@@ -1,0 +1,5813 @@
+[
+  {
+    "time": "2027-01-01T10:31:37.153046+00:00",
+    "kind": "read_plan",
+    "tool": "products",
+    "mode": "offline"
+  },
+  {
+    "time": "2027-01-01T10:31:37.161964+00:00",
+    "kind": "tool_call",
+    "method": "GET",
+    "path": "/products",
+    "inputs": {},
+    "attempt": 1,
+    "status": 200,
+    "output": [
+      {
+        "id": "SKU-001",
+        "name": "AeroPod Pro Wireless Earbuds",
+        "category": "audio",
+        "price": 139.0,
+        "unit_cost": 42.0,
+        "stock": 310,
+        "status": "active",
+        "supplier_max_restock": 500
+      },
+      {
+        "id": "SKU-002",
+        "name": "AeroPod Pro Wireless Earbuds (Mini)",
+        "category": "audio",
+        "price": 79.0,
+        "unit_cost": 31.0,
+        "stock": 215,
+        "status": "active",
+        "supplier_max_restock": 500
+      },
+      {
+        "id": "SKU-003",
+        "name": "StudioWave ANC Headphones",
+        "category": "audio",
+        "price": 189.0,
+        "unit_cost": 78.0,
+        "stock": 140,
+        "status": "active",
+        "supplier_max_restock": 300
+      },
+      {
+        "id": "SKU-004",
+        "name": "PulseGo Portable Bluetooth Speaker",
+        "category": "audio",
+        "price": 64.0,
+        "unit_cost": 24.0,
+        "stock": 190,
+        "status": "active",
+        "supplier_max_restock": 400
+      },
+      {
+        "id": "SKU-005",
+        "name": "ClearCast USB-C Podcast Mic",
+        "category": "audio",
+        "price": 119.0,
+        "unit_cost": 46.0,
+        "stock": 125,
+        "status": "active",
+        "supplier_max_restock": 300
+      },
+      {
+        "id": "SKU-006",
+        "name": "Acoustic Foam Desk Panels (6-Pack)",
+        "category": "audio",
+        "price": 38.0,
+        "unit_cost": 12.0,
+        "stock": 260,
+        "status": "active",
+        "supplier_max_restock": 500
+      },
+      {
+        "id": "SKU-007",
+        "name": "Braided Aux Audio Cable 1.5m",
+        "category": "audio",
+        "price": 16.0,
+        "unit_cost": 4.5,
+        "stock": 420,
+        "status": "active",
+        "supplier_max_restock": 800
+      },
+      {
+        "id": "SKU-008",
+        "name": "Luma Desk Lamp Pro",
+        "category": "home_office",
+        "price": 74.0,
+        "unit_cost": 28.0,
+        "stock": 105,
+        "status": "active",
+        "supplier_max_restock": 400
+      },
+      {
+        "id": "SKU-009",
+        "name": "Luma Desk Lamp",
+        "category": "home_office",
+        "price": 49.0,
+        "unit_cost": 19.0,
+        "stock": 280,
+        "status": "active",
+        "supplier_max_restock": 400
+      },
+      {
+        "id": "SKU-010",
+        "name": "KeyFlow Compact Mechanical Keyboard",
+        "category": "home_office",
+        "price": 129.0,
+        "unit_cost": 52.0,
+        "stock": 160,
+        "status": "active",
+        "supplier_max_restock": 300
+      },
+      {
+        "id": "SKU-011",
+        "name": "GlideErgo Wireless Vertical Mouse",
+        "category": "home_office",
+        "price": 54.0,
+        "unit_cost": 20.0,
+        "stock": 230,
+        "status": "active",
+        "supplier_max_restock": 400
+      },
+      {
+        "id": "SKU-012",
+        "name": "MonitorBar LED Screen Light",
+        "category": "home_office",
+        "price": 62.0,
+        "unit_cost": 23.0,
+        "stock": 175,
+        "status": "active",
+        "supplier_max_restock": 350
+      },
+      {
+        "id": "SKU-013",
+        "name": "FeltDesk Wool Desk Mat (Large)",
+        "category": "home_office",
+        "price": 44.0,
+        "unit_cost": 15.0,
+        "stock": 310,
+        "status": "active",
+        "supplier_max_restock": 500
+      },
+      {
+        "id": "SKU-014",
+        "name": "ErgoStand Aluminum Laptop Riser",
+        "category": "home_office",
+        "price": 58.0,
+        "unit_cost": 18.0,
+        "stock": 240,
+        "status": "hidden",
+        "supplier_max_restock": 500
+      },
+      {
+        "id": "SKU-015",
+        "name": "VoltHub 7-in-1 USB-C Dock",
+        "category": "accessories",
+        "price": 68.0,
+        "unit_cost": 26.0,
+        "stock": 195,
+        "status": "active",
+        "supplier_max_restock": 400
+      },
+      {
+        "id": "SKU-016",
+        "name": "GaN 65W Dual-Port Wall Charger",
+        "category": "accessories",
+        "price": 42.0,
+        "unit_cost": 15.0,
+        "stock": 290,
+        "status": "active",
+        "supplier_max_restock": 500
+      },
+      {
+        "id": "SKU-017",
+        "name": "MagSnap Aluminum Phone Stand",
+        "category": "accessories",
+        "price": 29.0,
+        "unit_cost": 9.5,
+        "stock": 340,
+        "status": "active",
+        "supplier_max_restock": 600
+      },
+      {
+        "id": "SKU-018",
+        "name": "CableTray Under-Desk Organizer",
+        "category": "accessories",
+        "price": 34.0,
+        "unit_cost": 11.0,
+        "stock": 220,
+        "status": "active",
+        "supplier_max_restock": 500
+      },
+      {
+        "id": "SKU-019",
+        "name": "Braided USB-C Cable 2m",
+        "category": "accessories",
+        "price": 18.0,
+        "unit_cost": 6.0,
+        "stock": 0,
+        "status": "active",
+        "supplier_max_restock": 600
+      },
+      {
+        "id": "SKU-020",
+        "name": "TechPouch Travel Organizer",
+        "category": "accessories",
+        "price": 36.0,
+        "unit_cost": 13.0,
+        "stock": 250,
+        "status": "active",
+        "supplier_max_restock": 500
+      }
+    ],
+    "latency_ms": 8.87
+  },
+  {
+    "time": "2027-01-01T10:31:37.162724+00:00",
+    "kind": "read_plan",
+    "tool": "metrics",
+    "mode": "offline"
+  },
+  {
+    "time": "2027-01-01T10:31:37.169459+00:00",
+    "kind": "tool_call",
+    "method": "GET",
+    "path": "/metrics",
+    "inputs": {},
+    "attempt": 1,
+    "status": 200,
+    "output": [
+      {
+        "date": "2026-11-01",
+        "product_id": "SKU-001",
+        "page_views": 416,
+        "add_to_carts": 74,
+        "orders": 33,
+        "revenue": 3267.0
+      },
+      {
+        "date": "2026-11-01",
+        "product_id": "SKU-002",
+        "page_views": 188,
+        "add_to_carts": 26,
+        "orders": 10,
+        "revenue": 790.0
+      },
+      {
+        "date": "2026-11-01",
+        "product_id": "SKU-003",
+        "page_views": 200,
+        "add_to_carts": 23,
+        "orders": 7,
+        "revenue": 1323.0
+      },
+      {
+        "date": "2026-11-01",
+        "product_id": "SKU-004",
+        "page_views": 182,
+        "add_to_carts": 23,
+        "orders": 9,
+        "revenue": 576.0
+      },
+      {
+        "date": "2026-11-01",
+        "product_id": "SKU-005",
+        "page_views": 151,
+        "add_to_carts": 18,
+        "orders": 6,
+        "revenue": 714.0
+      },
+      {
+        "date": "2026-11-01",
+        "product_id": "SKU-006",
+        "page_views": 119,
+        "add_to_carts": 18,
+        "orders": 7,
+        "revenue": 266.0
+      },
+      {
+        "date": "2026-11-01",
+        "product_id": "SKU-007",
+        "page_views": 99,
+        "add_to_carts": 18,
+        "orders": 7,
+        "revenue": 112.0
+      },
+      {
+        "date": "2026-11-01",
+        "product_id": "SKU-008",
+        "page_views": 440,
+        "add_to_carts": 77,
+        "orders": 35,
+        "revenue": 2590.0
+      },
+      {
+        "date": "2026-11-01",
+        "product_id": "SKU-009",
+        "page_views": 158,
+        "add_to_carts": 21,
+        "orders": 8,
+        "revenue": 392.0
+      },
+      {
+        "date": "2026-11-01",
+        "product_id": "SKU-010",
+        "page_views": 200,
+        "add_to_carts": 25,
+        "orders": 8,
+        "revenue": 1032.0
+      },
+      {
+        "date": "2026-11-01",
+        "product_id": "SKU-011",
+        "page_views": 180,
+        "add_to_carts": 26,
+        "orders": 10,
+        "revenue": 540.0
+      },
+      {
+        "date": "2026-11-01",
+        "product_id": "SKU-012",
+        "page_views": 156,
+        "add_to_carts": 19,
+        "orders": 7,
+        "revenue": 434.0
+      },
+      {
+        "date": "2026-11-01",
+        "product_id": "SKU-013",
+        "page_views": 144,
+        "add_to_carts": 24,
+        "orders": 9,
+        "revenue": 396.0
+      },
+      {
+        "date": "2026-11-01",
+        "product_id": "SKU-014",
+        "page_views": 362,
+        "add_to_carts": 63,
+        "orders": 30,
+        "revenue": 1740.0
+      },
+      {
+        "date": "2026-11-01",
+        "product_id": "SKU-015",
+        "page_views": 191,
+        "add_to_carts": 26,
+        "orders": 10,
+        "revenue": 680.0
+      },
+      {
+        "date": "2026-11-01",
+        "product_id": "SKU-016",
+        "page_views": 187,
+        "add_to_carts": 31,
+        "orders": 12,
+        "revenue": 504.0
+      },
+      {
+        "date": "2026-11-01",
+        "product_id": "SKU-017",
+        "page_views": 143,
+        "add_to_carts": 24,
+        "orders": 10,
+        "revenue": 290.0
+      },
+      {
+        "date": "2026-11-01",
+        "product_id": "SKU-018",
+        "page_views": 130,
+        "add_to_carts": 19,
+        "orders": 7,
+        "revenue": 238.0
+      },
+      {
+        "date": "2026-11-01",
+        "product_id": "SKU-019",
+        "page_views": 138,
+        "add_to_carts": 23,
+        "orders": 11,
+        "revenue": 198.0
+      },
+      {
+        "date": "2026-11-01",
+        "product_id": "SKU-020",
+        "page_views": 141,
+        "add_to_carts": 19,
+        "orders": 7,
+        "revenue": 252.0
+      },
+      {
+        "date": "2026-11-02",
+        "product_id": "SKU-001",
+        "page_views": 435,
+        "add_to_carts": 73,
+        "orders": 32,
+        "revenue": 3168.0
+      },
+      {
+        "date": "2026-11-02",
+        "product_id": "SKU-002",
+        "page_views": 186,
+        "add_to_carts": 26,
+        "orders": 10,
+        "revenue": 790.0
+      },
+      {
+        "date": "2026-11-02",
+        "product_id": "SKU-003",
+        "page_views": 205,
+        "add_to_carts": 22,
+        "orders": 7,
+        "revenue": 1323.0
+      },
+      {
+        "date": "2026-11-02",
+        "product_id": "SKU-004",
+        "page_views": 178,
+        "add_to_carts": 23,
+        "orders": 9,
+        "revenue": 576.0
+      },
+      {
+        "date": "2026-11-02",
+        "product_id": "SKU-005",
+        "page_views": 151,
+        "add_to_carts": 18,
+        "orders": 6,
+        "revenue": 714.0
+      },
+      {
+        "date": "2026-11-02",
+        "product_id": "SKU-006",
+        "page_views": 112,
+        "add_to_carts": 18,
+        "orders": 6,
+        "revenue": 228.0
+      },
+      {
+        "date": "2026-11-02",
+        "product_id": "SKU-007",
+        "page_views": 99,
+        "add_to_carts": 19,
+        "orders": 8,
+        "revenue": 128.0
+      },
+      {
+        "date": "2026-11-02",
+        "product_id": "SKU-008",
+        "page_views": 424,
+        "add_to_carts": 78,
+        "orders": 35,
+        "revenue": 2590.0
+      },
+      {
+        "date": "2026-11-02",
+        "product_id": "SKU-009",
+        "page_views": 169,
+        "add_to_carts": 25,
+        "orders": 10,
+        "revenue": 490.0
+      },
+      {
+        "date": "2026-11-02",
+        "product_id": "SKU-010",
+        "page_views": 208,
+        "add_to_carts": 25,
+        "orders": 8,
+        "revenue": 1032.0
+      },
+      {
+        "date": "2026-11-02",
+        "product_id": "SKU-011",
+        "page_views": 186,
+        "add_to_carts": 28,
+        "orders": 10,
+        "revenue": 540.0
+      },
+      {
+        "date": "2026-11-02",
+        "product_id": "SKU-012",
+        "page_views": 160,
+        "add_to_carts": 21,
+        "orders": 8,
+        "revenue": 496.0
+      },
+      {
+        "date": "2026-11-02",
+        "product_id": "SKU-013",
+        "page_views": 134,
+        "add_to_carts": 21,
+        "orders": 8,
+        "revenue": 352.0
+      },
+      {
+        "date": "2026-11-02",
+        "product_id": "SKU-014",
+        "page_views": 350,
+        "add_to_carts": 62,
+        "orders": 30,
+        "revenue": 1740.0
+      },
+      {
+        "date": "2026-11-02",
+        "product_id": "SKU-015",
+        "page_views": 199,
+        "add_to_carts": 29,
+        "orders": 11,
+        "revenue": 748.0
+      },
+      {
+        "date": "2026-11-02",
+        "product_id": "SKU-016",
+        "page_views": 182,
+        "add_to_carts": 29,
+        "orders": 11,
+        "revenue": 462.0
+      },
+      {
+        "date": "2026-11-02",
+        "product_id": "SKU-017",
+        "page_views": 157,
+        "add_to_carts": 25,
+        "orders": 10,
+        "revenue": 290.0
+      },
+      {
+        "date": "2026-11-02",
+        "product_id": "SKU-018",
+        "page_views": 129,
+        "add_to_carts": 18,
+        "orders": 7,
+        "revenue": 238.0
+      },
+      {
+        "date": "2026-11-02",
+        "product_id": "SKU-019",
+        "page_views": 142,
+        "add_to_carts": 25,
+        "orders": 12,
+        "revenue": 216.0
+      },
+      {
+        "date": "2026-11-02",
+        "product_id": "SKU-020",
+        "page_views": 131,
+        "add_to_carts": 19,
+        "orders": 7,
+        "revenue": 252.0
+      },
+      {
+        "date": "2026-11-03",
+        "product_id": "SKU-001",
+        "page_views": 414,
+        "add_to_carts": 70,
+        "orders": 31,
+        "revenue": 3069.0
+      },
+      {
+        "date": "2026-11-03",
+        "product_id": "SKU-002",
+        "page_views": 185,
+        "add_to_carts": 26,
+        "orders": 10,
+        "revenue": 790.0
+      },
+      {
+        "date": "2026-11-03",
+        "product_id": "SKU-003",
+        "page_views": 219,
+        "add_to_carts": 24,
+        "orders": 7,
+        "revenue": 1323.0
+      },
+      {
+        "date": "2026-11-03",
+        "product_id": "SKU-004",
+        "page_views": 179,
+        "add_to_carts": 24,
+        "orders": 9,
+        "revenue": 576.0
+      },
+      {
+        "date": "2026-11-03",
+        "product_id": "SKU-005",
+        "page_views": 150,
+        "add_to_carts": 18,
+        "orders": 6,
+        "revenue": 714.0
+      },
+      {
+        "date": "2026-11-03",
+        "product_id": "SKU-006",
+        "page_views": 110,
+        "add_to_carts": 16,
+        "orders": 6,
+        "revenue": 228.0
+      },
+      {
+        "date": "2026-11-03",
+        "product_id": "SKU-007",
+        "page_views": 98,
+        "add_to_carts": 18,
+        "orders": 8,
+        "revenue": 128.0
+      },
+      {
+        "date": "2026-11-03",
+        "product_id": "SKU-008",
+        "page_views": 423,
+        "add_to_carts": 75,
+        "orders": 34,
+        "revenue": 2516.0
+      },
+      {
+        "date": "2026-11-03",
+        "product_id": "SKU-009",
+        "page_views": 160,
+        "add_to_carts": 22,
+        "orders": 8,
+        "revenue": 392.0
+      },
+      {
+        "date": "2026-11-03",
+        "product_id": "SKU-010",
+        "page_views": 202,
+        "add_to_carts": 24,
+        "orders": 8,
+        "revenue": 1032.0
+      },
+      {
+        "date": "2026-11-03",
+        "product_id": "SKU-011",
+        "page_views": 179,
+        "add_to_carts": 27,
+        "orders": 10,
+        "revenue": 540.0
+      },
+      {
+        "date": "2026-11-03",
+        "product_id": "SKU-012",
+        "page_views": 162,
+        "add_to_carts": 21,
+        "orders": 8,
+        "revenue": 496.0
+      },
+      {
+        "date": "2026-11-03",
+        "product_id": "SKU-013",
+        "page_views": 139,
+        "add_to_carts": 21,
+        "orders": 8,
+        "revenue": 352.0
+      },
+      {
+        "date": "2026-11-03",
+        "product_id": "SKU-014",
+        "page_views": 351,
+        "add_to_carts": 61,
+        "orders": 30,
+        "revenue": 1740.0
+      },
+      {
+        "date": "2026-11-03",
+        "product_id": "SKU-015",
+        "page_views": 202,
+        "add_to_carts": 27,
+        "orders": 10,
+        "revenue": 680.0
+      },
+      {
+        "date": "2026-11-03",
+        "product_id": "SKU-016",
+        "page_views": 182,
+        "add_to_carts": 29,
+        "orders": 12,
+        "revenue": 504.0
+      },
+      {
+        "date": "2026-11-03",
+        "product_id": "SKU-017",
+        "page_views": 153,
+        "add_to_carts": 24,
+        "orders": 10,
+        "revenue": 290.0
+      },
+      {
+        "date": "2026-11-03",
+        "product_id": "SKU-018",
+        "page_views": 119,
+        "add_to_carts": 16,
+        "orders": 6,
+        "revenue": 204.0
+      },
+      {
+        "date": "2026-11-03",
+        "product_id": "SKU-019",
+        "page_views": 142,
+        "add_to_carts": 23,
+        "orders": 12,
+        "revenue": 216.0
+      },
+      {
+        "date": "2026-11-03",
+        "product_id": "SKU-020",
+        "page_views": 138,
+        "add_to_carts": 20,
+        "orders": 7,
+        "revenue": 252.0
+      },
+      {
+        "date": "2026-11-04",
+        "product_id": "SKU-001",
+        "page_views": 402,
+        "add_to_carts": 71,
+        "orders": 32,
+        "revenue": 3168.0
+      },
+      {
+        "date": "2026-11-04",
+        "product_id": "SKU-002",
+        "page_views": 187,
+        "add_to_carts": 26,
+        "orders": 10,
+        "revenue": 790.0
+      },
+      {
+        "date": "2026-11-04",
+        "product_id": "SKU-003",
+        "page_views": 211,
+        "add_to_carts": 22,
+        "orders": 7,
+        "revenue": 1323.0
+      },
+      {
+        "date": "2026-11-04",
+        "product_id": "SKU-004",
+        "page_views": 166,
+        "add_to_carts": 22,
+        "orders": 8,
+        "revenue": 512.0
+      },
+      {
+        "date": "2026-11-04",
+        "product_id": "SKU-005",
+        "page_views": 149,
+        "add_to_carts": 18,
+        "orders": 6,
+        "revenue": 714.0
+      },
+      {
+        "date": "2026-11-04",
+        "product_id": "SKU-006",
+        "page_views": 110,
+        "add_to_carts": 16,
+        "orders": 6,
+        "revenue": 228.0
+      },
+      {
+        "date": "2026-11-04",
+        "product_id": "SKU-007",
+        "page_views": 99,
+        "add_to_carts": 19,
+        "orders": 8,
+        "revenue": 128.0
+      },
+      {
+        "date": "2026-11-04",
+        "product_id": "SKU-008",
+        "page_views": 454,
+        "add_to_carts": 85,
+        "orders": 38,
+        "revenue": 2812.0
+      },
+      {
+        "date": "2026-11-04",
+        "product_id": "SKU-009",
+        "page_views": 164,
+        "add_to_carts": 23,
+        "orders": 9,
+        "revenue": 441.0
+      },
+      {
+        "date": "2026-11-04",
+        "product_id": "SKU-010",
+        "page_views": 203,
+        "add_to_carts": 25,
+        "orders": 8,
+        "revenue": 1032.0
+      },
+      {
+        "date": "2026-11-04",
+        "product_id": "SKU-011",
+        "page_views": 178,
+        "add_to_carts": 27,
+        "orders": 10,
+        "revenue": 540.0
+      },
+      {
+        "date": "2026-11-04",
+        "product_id": "SKU-012",
+        "page_views": 151,
+        "add_to_carts": 20,
+        "orders": 8,
+        "revenue": 496.0
+      },
+      {
+        "date": "2026-11-04",
+        "product_id": "SKU-013",
+        "page_views": 133,
+        "add_to_carts": 22,
+        "orders": 8,
+        "revenue": 352.0
+      },
+      {
+        "date": "2026-11-04",
+        "product_id": "SKU-014",
+        "page_views": 364,
+        "add_to_carts": 61,
+        "orders": 29,
+        "revenue": 1682.0
+      },
+      {
+        "date": "2026-11-04",
+        "product_id": "SKU-015",
+        "page_views": 185,
+        "add_to_carts": 27,
+        "orders": 10,
+        "revenue": 680.0
+      },
+      {
+        "date": "2026-11-04",
+        "product_id": "SKU-016",
+        "page_views": 193,
+        "add_to_carts": 31,
+        "orders": 12,
+        "revenue": 504.0
+      },
+      {
+        "date": "2026-11-04",
+        "product_id": "SKU-017",
+        "page_views": 147,
+        "add_to_carts": 25,
+        "orders": 10,
+        "revenue": 290.0
+      },
+      {
+        "date": "2026-11-04",
+        "product_id": "SKU-018",
+        "page_views": 128,
+        "add_to_carts": 18,
+        "orders": 7,
+        "revenue": 238.0
+      },
+      {
+        "date": "2026-11-04",
+        "product_id": "SKU-019",
+        "page_views": 137,
+        "add_to_carts": 24,
+        "orders": 12,
+        "revenue": 216.0
+      },
+      {
+        "date": "2026-11-04",
+        "product_id": "SKU-020",
+        "page_views": 136,
+        "add_to_carts": 19,
+        "orders": 7,
+        "revenue": 252.0
+      },
+      {
+        "date": "2026-11-05",
+        "product_id": "SKU-001",
+        "page_views": 414,
+        "add_to_carts": 69,
+        "orders": 31,
+        "revenue": 3069.0
+      },
+      {
+        "date": "2026-11-05",
+        "product_id": "SKU-002",
+        "page_views": 191,
+        "add_to_carts": 26,
+        "orders": 10,
+        "revenue": 790.0
+      },
+      {
+        "date": "2026-11-05",
+        "product_id": "SKU-003",
+        "page_views": 217,
+        "add_to_carts": 24,
+        "orders": 7,
+        "revenue": 1323.0
+      },
+      {
+        "date": "2026-11-05",
+        "product_id": "SKU-004",
+        "page_views": 174,
+        "add_to_carts": 22,
+        "orders": 8,
+        "revenue": 512.0
+      },
+      {
+        "date": "2026-11-05",
+        "product_id": "SKU-005",
+        "page_views": 145,
+        "add_to_carts": 17,
+        "orders": 6,
+        "revenue": 714.0
+      },
+      {
+        "date": "2026-11-05",
+        "product_id": "SKU-006",
+        "page_views": 110,
+        "add_to_carts": 16,
+        "orders": 6,
+        "revenue": 228.0
+      },
+      {
+        "date": "2026-11-05",
+        "product_id": "SKU-007",
+        "page_views": 98,
+        "add_to_carts": 18,
+        "orders": 7,
+        "revenue": 112.0
+      },
+      {
+        "date": "2026-11-05",
+        "product_id": "SKU-008",
+        "page_views": 436,
+        "add_to_carts": 79,
+        "orders": 35,
+        "revenue": 2590.0
+      },
+      {
+        "date": "2026-11-05",
+        "product_id": "SKU-009",
+        "page_views": 169,
+        "add_to_carts": 24,
+        "orders": 9,
+        "revenue": 441.0
+      },
+      {
+        "date": "2026-11-05",
+        "product_id": "SKU-010",
+        "page_views": 199,
+        "add_to_carts": 25,
+        "orders": 8,
+        "revenue": 1032.0
+      },
+      {
+        "date": "2026-11-05",
+        "product_id": "SKU-011",
+        "page_views": 184,
+        "add_to_carts": 27,
+        "orders": 10,
+        "revenue": 540.0
+      },
+      {
+        "date": "2026-11-05",
+        "product_id": "SKU-012",
+        "page_views": 156,
+        "add_to_carts": 21,
+        "orders": 8,
+        "revenue": 496.0
+      },
+      {
+        "date": "2026-11-05",
+        "product_id": "SKU-013",
+        "page_views": 142,
+        "add_to_carts": 22,
+        "orders": 8,
+        "revenue": 352.0
+      },
+      {
+        "date": "2026-11-05",
+        "product_id": "SKU-014",
+        "page_views": 363,
+        "add_to_carts": 61,
+        "orders": 29,
+        "revenue": 1682.0
+      },
+      {
+        "date": "2026-11-05",
+        "product_id": "SKU-015",
+        "page_views": 204,
+        "add_to_carts": 30,
+        "orders": 11,
+        "revenue": 748.0
+      },
+      {
+        "date": "2026-11-05",
+        "product_id": "SKU-016",
+        "page_views": 185,
+        "add_to_carts": 29,
+        "orders": 12,
+        "revenue": 504.0
+      },
+      {
+        "date": "2026-11-05",
+        "product_id": "SKU-017",
+        "page_views": 154,
+        "add_to_carts": 24,
+        "orders": 10,
+        "revenue": 290.0
+      },
+      {
+        "date": "2026-11-05",
+        "product_id": "SKU-018",
+        "page_views": 126,
+        "add_to_carts": 18,
+        "orders": 7,
+        "revenue": 238.0
+      },
+      {
+        "date": "2026-11-05",
+        "product_id": "SKU-019",
+        "page_views": 135,
+        "add_to_carts": 22,
+        "orders": 11,
+        "revenue": 198.0
+      },
+      {
+        "date": "2026-11-05",
+        "product_id": "SKU-020",
+        "page_views": 139,
+        "add_to_carts": 20,
+        "orders": 8,
+        "revenue": 288.0
+      },
+      {
+        "date": "2026-11-06",
+        "product_id": "SKU-001",
+        "page_views": 409,
+        "add_to_carts": 71,
+        "orders": 32,
+        "revenue": 3168.0
+      },
+      {
+        "date": "2026-11-06",
+        "product_id": "SKU-002",
+        "page_views": 190,
+        "add_to_carts": 26,
+        "orders": 10,
+        "revenue": 790.0
+      },
+      {
+        "date": "2026-11-06",
+        "product_id": "SKU-003",
+        "page_views": 211,
+        "add_to_carts": 24,
+        "orders": 7,
+        "revenue": 1323.0
+      },
+      {
+        "date": "2026-11-06",
+        "product_id": "SKU-004",
+        "page_views": 179,
+        "add_to_carts": 23,
+        "orders": 8,
+        "revenue": 512.0
+      },
+      {
+        "date": "2026-11-06",
+        "product_id": "SKU-005",
+        "page_views": 151,
+        "add_to_carts": 19,
+        "orders": 6,
+        "revenue": 714.0
+      },
+      {
+        "date": "2026-11-06",
+        "product_id": "SKU-006",
+        "page_views": 113,
+        "add_to_carts": 17,
+        "orders": 6,
+        "revenue": 228.0
+      },
+      {
+        "date": "2026-11-06",
+        "product_id": "SKU-007",
+        "page_views": 91,
+        "add_to_carts": 16,
+        "orders": 6,
+        "revenue": 96.0
+      },
+      {
+        "date": "2026-11-06",
+        "product_id": "SKU-008",
+        "page_views": 432,
+        "add_to_carts": 77,
+        "orders": 34,
+        "revenue": 2516.0
+      },
+      {
+        "date": "2026-11-06",
+        "product_id": "SKU-009",
+        "page_views": 170,
+        "add_to_carts": 24,
+        "orders": 9,
+        "revenue": 441.0
+      },
+      {
+        "date": "2026-11-06",
+        "product_id": "SKU-010",
+        "page_views": 210,
+        "add_to_carts": 26,
+        "orders": 8,
+        "revenue": 1032.0
+      },
+      {
+        "date": "2026-11-06",
+        "product_id": "SKU-011",
+        "page_views": 186,
+        "add_to_carts": 29,
+        "orders": 11,
+        "revenue": 594.0
+      },
+      {
+        "date": "2026-11-06",
+        "product_id": "SKU-012",
+        "page_views": 155,
+        "add_to_carts": 19,
+        "orders": 7,
+        "revenue": 434.0
+      },
+      {
+        "date": "2026-11-06",
+        "product_id": "SKU-013",
+        "page_views": 135,
+        "add_to_carts": 22,
+        "orders": 9,
+        "revenue": 396.0
+      },
+      {
+        "date": "2026-11-06",
+        "product_id": "SKU-014",
+        "page_views": 366,
+        "add_to_carts": 65,
+        "orders": 31,
+        "revenue": 1798.0
+      },
+      {
+        "date": "2026-11-06",
+        "product_id": "SKU-015",
+        "page_views": 197,
+        "add_to_carts": 26,
+        "orders": 10,
+        "revenue": 680.0
+      },
+      {
+        "date": "2026-11-06",
+        "product_id": "SKU-016",
+        "page_views": 187,
+        "add_to_carts": 29,
+        "orders": 11,
+        "revenue": 462.0
+      },
+      {
+        "date": "2026-11-06",
+        "product_id": "SKU-017",
+        "page_views": 145,
+        "add_to_carts": 22,
+        "orders": 9,
+        "revenue": 261.0
+      },
+      {
+        "date": "2026-11-06",
+        "product_id": "SKU-018",
+        "page_views": 122,
+        "add_to_carts": 17,
+        "orders": 7,
+        "revenue": 238.0
+      },
+      {
+        "date": "2026-11-06",
+        "product_id": "SKU-019",
+        "page_views": 135,
+        "add_to_carts": 22,
+        "orders": 11,
+        "revenue": 198.0
+      },
+      {
+        "date": "2026-11-06",
+        "product_id": "SKU-020",
+        "page_views": 130,
+        "add_to_carts": 18,
+        "orders": 7,
+        "revenue": 252.0
+      },
+      {
+        "date": "2026-11-07",
+        "product_id": "SKU-001",
+        "page_views": 408,
+        "add_to_carts": 71,
+        "orders": 32,
+        "revenue": 3168.0
+      },
+      {
+        "date": "2026-11-07",
+        "product_id": "SKU-002",
+        "page_views": 191,
+        "add_to_carts": 27,
+        "orders": 10,
+        "revenue": 790.0
+      },
+      {
+        "date": "2026-11-07",
+        "product_id": "SKU-003",
+        "page_views": 203,
+        "add_to_carts": 22,
+        "orders": 7,
+        "revenue": 1323.0
+      },
+      {
+        "date": "2026-11-07",
+        "product_id": "SKU-004",
+        "page_views": 183,
+        "add_to_carts": 23,
+        "orders": 9,
+        "revenue": 576.0
+      },
+      {
+        "date": "2026-11-07",
+        "product_id": "SKU-005",
+        "page_views": 151,
+        "add_to_carts": 18,
+        "orders": 6,
+        "revenue": 714.0
+      },
+      {
+        "date": "2026-11-07",
+        "product_id": "SKU-006",
+        "page_views": 110,
+        "add_to_carts": 17,
+        "orders": 6,
+        "revenue": 228.0
+      },
+      {
+        "date": "2026-11-07",
+        "product_id": "SKU-007",
+        "page_views": 93,
+        "add_to_carts": 16,
+        "orders": 7,
+        "revenue": 112.0
+      },
+      {
+        "date": "2026-11-07",
+        "product_id": "SKU-008",
+        "page_views": 422,
+        "add_to_carts": 74,
+        "orders": 33,
+        "revenue": 2442.0
+      },
+      {
+        "date": "2026-11-07",
+        "product_id": "SKU-009",
+        "page_views": 173,
+        "add_to_carts": 24,
+        "orders": 9,
+        "revenue": 441.0
+      },
+      {
+        "date": "2026-11-07",
+        "product_id": "SKU-010",
+        "page_views": 208,
+        "add_to_carts": 25,
+        "orders": 8,
+        "revenue": 1032.0
+      },
+      {
+        "date": "2026-11-07",
+        "product_id": "SKU-011",
+        "page_views": 184,
+        "add_to_carts": 27,
+        "orders": 10,
+        "revenue": 540.0
+      },
+      {
+        "date": "2026-11-07",
+        "product_id": "SKU-012",
+        "page_views": 161,
+        "add_to_carts": 20,
+        "orders": 8,
+        "revenue": 496.0
+      },
+      {
+        "date": "2026-11-07",
+        "product_id": "SKU-013",
+        "page_views": 142,
+        "add_to_carts": 22,
+        "orders": 9,
+        "revenue": 396.0
+      },
+      {
+        "date": "2026-11-07",
+        "product_id": "SKU-014",
+        "page_views": 353,
+        "add_to_carts": 60,
+        "orders": 29,
+        "revenue": 1682.0
+      },
+      {
+        "date": "2026-11-07",
+        "product_id": "SKU-015",
+        "page_views": 189,
+        "add_to_carts": 27,
+        "orders": 10,
+        "revenue": 680.0
+      },
+      {
+        "date": "2026-11-07",
+        "product_id": "SKU-016",
+        "page_views": 180,
+        "add_to_carts": 30,
+        "orders": 12,
+        "revenue": 504.0
+      },
+      {
+        "date": "2026-11-07",
+        "product_id": "SKU-017",
+        "page_views": 147,
+        "add_to_carts": 24,
+        "orders": 10,
+        "revenue": 290.0
+      },
+      {
+        "date": "2026-11-07",
+        "product_id": "SKU-018",
+        "page_views": 126,
+        "add_to_carts": 18,
+        "orders": 7,
+        "revenue": 238.0
+      },
+      {
+        "date": "2026-11-07",
+        "product_id": "SKU-019",
+        "page_views": 146,
+        "add_to_carts": 25,
+        "orders": 12,
+        "revenue": 216.0
+      },
+      {
+        "date": "2026-11-07",
+        "product_id": "SKU-020",
+        "page_views": 134,
+        "add_to_carts": 19,
+        "orders": 7,
+        "revenue": 252.0
+      },
+      {
+        "date": "2026-11-08",
+        "product_id": "SKU-001",
+        "page_views": 412,
+        "add_to_carts": 71,
+        "orders": 32,
+        "revenue": 3168.0
+      },
+      {
+        "date": "2026-11-08",
+        "product_id": "SKU-002",
+        "page_views": 193,
+        "add_to_carts": 26,
+        "orders": 10,
+        "revenue": 790.0
+      },
+      {
+        "date": "2026-11-08",
+        "product_id": "SKU-003",
+        "page_views": 211,
+        "add_to_carts": 24,
+        "orders": 7,
+        "revenue": 1323.0
+      },
+      {
+        "date": "2026-11-08",
+        "product_id": "SKU-004",
+        "page_views": 181,
+        "add_to_carts": 23,
+        "orders": 9,
+        "revenue": 576.0
+      },
+      {
+        "date": "2026-11-08",
+        "product_id": "SKU-005",
+        "page_views": 144,
+        "add_to_carts": 17,
+        "orders": 6,
+        "revenue": 714.0
+      },
+      {
+        "date": "2026-11-08",
+        "product_id": "SKU-006",
+        "page_views": 115,
+        "add_to_carts": 17,
+        "orders": 6,
+        "revenue": 228.0
+      },
+      {
+        "date": "2026-11-08",
+        "product_id": "SKU-007",
+        "page_views": 91,
+        "add_to_carts": 16,
+        "orders": 7,
+        "revenue": 112.0
+      },
+      {
+        "date": "2026-11-08",
+        "product_id": "SKU-008",
+        "page_views": 427,
+        "add_to_carts": 75,
+        "orders": 34,
+        "revenue": 2516.0
+      },
+      {
+        "date": "2026-11-08",
+        "product_id": "SKU-009",
+        "page_views": 164,
+        "add_to_carts": 22,
+        "orders": 9,
+        "revenue": 441.0
+      },
+      {
+        "date": "2026-11-08",
+        "product_id": "SKU-010",
+        "page_views": 208,
+        "add_to_carts": 26,
+        "orders": 8,
+        "revenue": 1032.0
+      },
+      {
+        "date": "2026-11-08",
+        "product_id": "SKU-011",
+        "page_views": 177,
+        "add_to_carts": 27,
+        "orders": 10,
+        "revenue": 540.0
+      },
+      {
+        "date": "2026-11-08",
+        "product_id": "SKU-012",
+        "page_views": 162,
+        "add_to_carts": 21,
+        "orders": 8,
+        "revenue": 496.0
+      },
+      {
+        "date": "2026-11-08",
+        "product_id": "SKU-013",
+        "page_views": 135,
+        "add_to_carts": 22,
+        "orders": 9,
+        "revenue": 396.0
+      },
+      {
+        "date": "2026-11-08",
+        "product_id": "SKU-014",
+        "page_views": 363,
+        "add_to_carts": 63,
+        "orders": 30,
+        "revenue": 1740.0
+      },
+      {
+        "date": "2026-11-08",
+        "product_id": "SKU-015",
+        "page_views": 203,
+        "add_to_carts": 27,
+        "orders": 10,
+        "revenue": 680.0
+      },
+      {
+        "date": "2026-11-08",
+        "product_id": "SKU-016",
+        "page_views": 192,
+        "add_to_carts": 29,
+        "orders": 12,
+        "revenue": 504.0
+      },
+      {
+        "date": "2026-11-08",
+        "product_id": "SKU-017",
+        "page_views": 152,
+        "add_to_carts": 25,
+        "orders": 10,
+        "revenue": 290.0
+      },
+      {
+        "date": "2026-11-08",
+        "product_id": "SKU-018",
+        "page_views": 125,
+        "add_to_carts": 17,
+        "orders": 7,
+        "revenue": 238.0
+      },
+      {
+        "date": "2026-11-08",
+        "product_id": "SKU-019",
+        "page_views": 143,
+        "add_to_carts": 25,
+        "orders": 12,
+        "revenue": 216.0
+      },
+      {
+        "date": "2026-11-08",
+        "product_id": "SKU-020",
+        "page_views": 133,
+        "add_to_carts": 19,
+        "orders": 7,
+        "revenue": 252.0
+      },
+      {
+        "date": "2026-11-09",
+        "product_id": "SKU-001",
+        "page_views": 416,
+        "add_to_carts": 71,
+        "orders": 32,
+        "revenue": 3168.0
+      },
+      {
+        "date": "2026-11-09",
+        "product_id": "SKU-002",
+        "page_views": 192,
+        "add_to_carts": 26,
+        "orders": 10,
+        "revenue": 790.0
+      },
+      {
+        "date": "2026-11-09",
+        "product_id": "SKU-003",
+        "page_views": 220,
+        "add_to_carts": 25,
+        "orders": 7,
+        "revenue": 1323.0
+      },
+      {
+        "date": "2026-11-09",
+        "product_id": "SKU-004",
+        "page_views": 166,
+        "add_to_carts": 21,
+        "orders": 8,
+        "revenue": 512.0
+      },
+      {
+        "date": "2026-11-09",
+        "product_id": "SKU-005",
+        "page_views": 144,
+        "add_to_carts": 17,
+        "orders": 6,
+        "revenue": 714.0
+      },
+      {
+        "date": "2026-11-09",
+        "product_id": "SKU-006",
+        "page_views": 110,
+        "add_to_carts": 16,
+        "orders": 6,
+        "revenue": 228.0
+      },
+      {
+        "date": "2026-11-09",
+        "product_id": "SKU-007",
+        "page_views": 93,
+        "add_to_carts": 17,
+        "orders": 7,
+        "revenue": 112.0
+      },
+      {
+        "date": "2026-11-09",
+        "product_id": "SKU-008",
+        "page_views": 423,
+        "add_to_carts": 78,
+        "orders": 35,
+        "revenue": 2590.0
+      },
+      {
+        "date": "2026-11-09",
+        "product_id": "SKU-009",
+        "page_views": 163,
+        "add_to_carts": 23,
+        "orders": 9,
+        "revenue": 441.0
+      },
+      {
+        "date": "2026-11-09",
+        "product_id": "SKU-010",
+        "page_views": 213,
+        "add_to_carts": 26,
+        "orders": 8,
+        "revenue": 1032.0
+      },
+      {
+        "date": "2026-11-09",
+        "product_id": "SKU-011",
+        "page_views": 186,
+        "add_to_carts": 27,
+        "orders": 10,
+        "revenue": 540.0
+      },
+      {
+        "date": "2026-11-09",
+        "product_id": "SKU-012",
+        "page_views": 160,
+        "add_to_carts": 20,
+        "orders": 8,
+        "revenue": 496.0
+      },
+      {
+        "date": "2026-11-09",
+        "product_id": "SKU-013",
+        "page_views": 138,
+        "add_to_carts": 22,
+        "orders": 8,
+        "revenue": 352.0
+      },
+      {
+        "date": "2026-11-09",
+        "product_id": "SKU-014",
+        "page_views": 358,
+        "add_to_carts": 59,
+        "orders": 29,
+        "revenue": 1682.0
+      },
+      {
+        "date": "2026-11-09",
+        "product_id": "SKU-015",
+        "page_views": 202,
+        "add_to_carts": 29,
+        "orders": 11,
+        "revenue": 748.0
+      },
+      {
+        "date": "2026-11-09",
+        "product_id": "SKU-016",
+        "page_views": 188,
+        "add_to_carts": 29,
+        "orders": 12,
+        "revenue": 504.0
+      },
+      {
+        "date": "2026-11-09",
+        "product_id": "SKU-017",
+        "page_views": 154,
+        "add_to_carts": 24,
+        "orders": 10,
+        "revenue": 290.0
+      },
+      {
+        "date": "2026-11-09",
+        "product_id": "SKU-018",
+        "page_views": 127,
+        "add_to_carts": 17,
+        "orders": 7,
+        "revenue": 238.0
+      },
+      {
+        "date": "2026-11-09",
+        "product_id": "SKU-019",
+        "page_views": 138,
+        "add_to_carts": 23,
+        "orders": 11,
+        "revenue": 198.0
+      },
+      {
+        "date": "2026-11-09",
+        "product_id": "SKU-020",
+        "page_views": 131,
+        "add_to_carts": 18,
+        "orders": 7,
+        "revenue": 252.0
+      },
+      {
+        "date": "2026-11-10",
+        "product_id": "SKU-001",
+        "page_views": 407,
+        "add_to_carts": 70,
+        "orders": 31,
+        "revenue": 3069.0
+      },
+      {
+        "date": "2026-11-10",
+        "product_id": "SKU-002",
+        "page_views": 183,
+        "add_to_carts": 26,
+        "orders": 10,
+        "revenue": 790.0
+      },
+      {
+        "date": "2026-11-10",
+        "product_id": "SKU-003",
+        "page_views": 217,
+        "add_to_carts": 23,
+        "orders": 7,
+        "revenue": 1323.0
+      },
+      {
+        "date": "2026-11-10",
+        "product_id": "SKU-004",
+        "page_views": 170,
+        "add_to_carts": 22,
+        "orders": 8,
+        "revenue": 512.0
+      },
+      {
+        "date": "2026-11-10",
+        "product_id": "SKU-005",
+        "page_views": 138,
+        "add_to_carts": 17,
+        "orders": 6,
+        "revenue": 714.0
+      },
+      {
+        "date": "2026-11-10",
+        "product_id": "SKU-006",
+        "page_views": 114,
+        "add_to_carts": 17,
+        "orders": 6,
+        "revenue": 228.0
+      },
+      {
+        "date": "2026-11-10",
+        "product_id": "SKU-007",
+        "page_views": 91,
+        "add_to_carts": 16,
+        "orders": 7,
+        "revenue": 112.0
+      },
+      {
+        "date": "2026-11-10",
+        "product_id": "SKU-008",
+        "page_views": 420,
+        "add_to_carts": 77,
+        "orders": 34,
+        "revenue": 2516.0
+      },
+      {
+        "date": "2026-11-10",
+        "product_id": "SKU-009",
+        "page_views": 164,
+        "add_to_carts": 23,
+        "orders": 9,
+        "revenue": 441.0
+      },
+      {
+        "date": "2026-11-10",
+        "product_id": "SKU-010",
+        "page_views": 210,
+        "add_to_carts": 25,
+        "orders": 8,
+        "revenue": 1032.0
+      },
+      {
+        "date": "2026-11-10",
+        "product_id": "SKU-011",
+        "page_views": 179,
+        "add_to_carts": 28,
+        "orders": 10,
+        "revenue": 540.0
+      },
+      {
+        "date": "2026-11-10",
+        "product_id": "SKU-012",
+        "page_views": 154,
+        "add_to_carts": 21,
+        "orders": 8,
+        "revenue": 496.0
+      },
+      {
+        "date": "2026-11-10",
+        "product_id": "SKU-013",
+        "page_views": 141,
+        "add_to_carts": 24,
+        "orders": 9,
+        "revenue": 396.0
+      },
+      {
+        "date": "2026-11-10",
+        "product_id": "SKU-014",
+        "page_views": 381,
+        "add_to_carts": 68,
+        "orders": 33,
+        "revenue": 1914.0
+      },
+      {
+        "date": "2026-11-10",
+        "product_id": "SKU-015",
+        "page_views": 193,
+        "add_to_carts": 26,
+        "orders": 10,
+        "revenue": 680.0
+      },
+      {
+        "date": "2026-11-10",
+        "product_id": "SKU-016",
+        "page_views": 182,
+        "add_to_carts": 28,
+        "orders": 11,
+        "revenue": 462.0
+      },
+      {
+        "date": "2026-11-10",
+        "product_id": "SKU-017",
+        "page_views": 144,
+        "add_to_carts": 23,
+        "orders": 9,
+        "revenue": 261.0
+      },
+      {
+        "date": "2026-11-10",
+        "product_id": "SKU-018",
+        "page_views": 124,
+        "add_to_carts": 17,
+        "orders": 7,
+        "revenue": 238.0
+      },
+      {
+        "date": "2026-11-10",
+        "product_id": "SKU-019",
+        "page_views": 146,
+        "add_to_carts": 26,
+        "orders": 13,
+        "revenue": 234.0
+      },
+      {
+        "date": "2026-11-10",
+        "product_id": "SKU-020",
+        "page_views": 135,
+        "add_to_carts": 19,
+        "orders": 7,
+        "revenue": 252.0
+      },
+      {
+        "date": "2026-11-11",
+        "product_id": "SKU-001",
+        "page_views": 432,
+        "add_to_carts": 75,
+        "orders": 34,
+        "revenue": 3366.0
+      },
+      {
+        "date": "2026-11-11",
+        "product_id": "SKU-002",
+        "page_views": 198,
+        "add_to_carts": 29,
+        "orders": 11,
+        "revenue": 869.0
+      },
+      {
+        "date": "2026-11-11",
+        "product_id": "SKU-003",
+        "page_views": 206,
+        "add_to_carts": 22,
+        "orders": 6,
+        "revenue": 1134.0
+      },
+      {
+        "date": "2026-11-11",
+        "product_id": "SKU-004",
+        "page_views": 166,
+        "add_to_carts": 22,
+        "orders": 8,
+        "revenue": 512.0
+      },
+      {
+        "date": "2026-11-11",
+        "product_id": "SKU-005",
+        "page_views": 151,
+        "add_to_carts": 18,
+        "orders": 6,
+        "revenue": 714.0
+      },
+      {
+        "date": "2026-11-11",
+        "product_id": "SKU-006",
+        "page_views": 117,
+        "add_to_carts": 18,
+        "orders": 7,
+        "revenue": 266.0
+      },
+      {
+        "date": "2026-11-11",
+        "product_id": "SKU-007",
+        "page_views": 94,
+        "add_to_carts": 17,
+        "orders": 7,
+        "revenue": 112.0
+      },
+      {
+        "date": "2026-11-11",
+        "product_id": "SKU-008",
+        "page_views": 418,
+        "add_to_carts": 76,
+        "orders": 34,
+        "revenue": 2516.0
+      },
+      {
+        "date": "2026-11-11",
+        "product_id": "SKU-009",
+        "page_views": 165,
+        "add_to_carts": 22,
+        "orders": 9,
+        "revenue": 441.0
+      },
+      {
+        "date": "2026-11-11",
+        "product_id": "SKU-010",
+        "page_views": 201,
+        "add_to_carts": 24,
+        "orders": 8,
+        "revenue": 1032.0
+      },
+      {
+        "date": "2026-11-11",
+        "product_id": "SKU-011",
+        "page_views": 185,
+        "add_to_carts": 27,
+        "orders": 10,
+        "revenue": 540.0
+      },
+      {
+        "date": "2026-11-11",
+        "product_id": "SKU-012",
+        "page_views": 161,
+        "add_to_carts": 20,
+        "orders": 8,
+        "revenue": 496.0
+      },
+      {
+        "date": "2026-11-11",
+        "product_id": "SKU-013",
+        "page_views": 139,
+        "add_to_carts": 23,
+        "orders": 9,
+        "revenue": 396.0
+      },
+      {
+        "date": "2026-11-11",
+        "product_id": "SKU-014",
+        "page_views": 383,
+        "add_to_carts": 66,
+        "orders": 32,
+        "revenue": 1856.0
+      },
+      {
+        "date": "2026-11-11",
+        "product_id": "SKU-015",
+        "page_views": 195,
+        "add_to_carts": 26,
+        "orders": 10,
+        "revenue": 680.0
+      },
+      {
+        "date": "2026-11-11",
+        "product_id": "SKU-016",
+        "page_views": 186,
+        "add_to_carts": 31,
+        "orders": 12,
+        "revenue": 504.0
+      },
+      {
+        "date": "2026-11-11",
+        "product_id": "SKU-017",
+        "page_views": 147,
+        "add_to_carts": 22,
+        "orders": 9,
+        "revenue": 261.0
+      },
+      {
+        "date": "2026-11-11",
+        "product_id": "SKU-018",
+        "page_views": 126,
+        "add_to_carts": 17,
+        "orders": 7,
+        "revenue": 238.0
+      },
+      {
+        "date": "2026-11-11",
+        "product_id": "SKU-019",
+        "page_views": 138,
+        "add_to_carts": 24,
+        "orders": 12,
+        "revenue": 216.0
+      },
+      {
+        "date": "2026-11-11",
+        "product_id": "SKU-020",
+        "page_views": 129,
+        "add_to_carts": 17,
+        "orders": 6,
+        "revenue": 216.0
+      },
+      {
+        "date": "2026-11-12",
+        "product_id": "SKU-001",
+        "page_views": 438,
+        "add_to_carts": 72,
+        "orders": 32,
+        "revenue": 3168.0
+      },
+      {
+        "date": "2026-11-12",
+        "product_id": "SKU-002",
+        "page_views": 190,
+        "add_to_carts": 27,
+        "orders": 10,
+        "revenue": 790.0
+      },
+      {
+        "date": "2026-11-12",
+        "product_id": "SKU-003",
+        "page_views": 218,
+        "add_to_carts": 24,
+        "orders": 7,
+        "revenue": 1323.0
+      },
+      {
+        "date": "2026-11-12",
+        "product_id": "SKU-004",
+        "page_views": 170,
+        "add_to_carts": 22,
+        "orders": 8,
+        "revenue": 512.0
+      },
+      {
+        "date": "2026-11-12",
+        "product_id": "SKU-005",
+        "page_views": 142,
+        "add_to_carts": 17,
+        "orders": 6,
+        "revenue": 714.0
+      },
+      {
+        "date": "2026-11-12",
+        "product_id": "SKU-006",
+        "page_views": 110,
+        "add_to_carts": 16,
+        "orders": 6,
+        "revenue": 228.0
+      },
+      {
+        "date": "2026-11-12",
+        "product_id": "SKU-007",
+        "page_views": 92,
+        "add_to_carts": 17,
+        "orders": 7,
+        "revenue": 112.0
+      },
+      {
+        "date": "2026-11-12",
+        "product_id": "SKU-008",
+        "page_views": 416,
+        "add_to_carts": 73,
+        "orders": 33,
+        "revenue": 2442.0
+      },
+      {
+        "date": "2026-11-12",
+        "product_id": "SKU-009",
+        "page_views": 159,
+        "add_to_carts": 23,
+        "orders": 9,
+        "revenue": 441.0
+      },
+      {
+        "date": "2026-11-12",
+        "product_id": "SKU-010",
+        "page_views": 211,
+        "add_to_carts": 25,
+        "orders": 8,
+        "revenue": 1032.0
+      },
+      {
+        "date": "2026-11-12",
+        "product_id": "SKU-011",
+        "page_views": 182,
+        "add_to_carts": 27,
+        "orders": 10,
+        "revenue": 540.0
+      },
+      {
+        "date": "2026-11-12",
+        "product_id": "SKU-012",
+        "page_views": 148,
+        "add_to_carts": 19,
+        "orders": 7,
+        "revenue": 434.0
+      },
+      {
+        "date": "2026-11-12",
+        "product_id": "SKU-013",
+        "page_views": 135,
+        "add_to_carts": 21,
+        "orders": 8,
+        "revenue": 352.0
+      },
+      {
+        "date": "2026-11-12",
+        "product_id": "SKU-014",
+        "page_views": 362,
+        "add_to_carts": 62,
+        "orders": 30,
+        "revenue": 1740.0
+      },
+      {
+        "date": "2026-11-12",
+        "product_id": "SKU-015",
+        "page_views": 196,
+        "add_to_carts": 28,
+        "orders": 10,
+        "revenue": 680.0
+      },
+      {
+        "date": "2026-11-12",
+        "product_id": "SKU-016",
+        "page_views": 189,
+        "add_to_carts": 31,
+        "orders": 12,
+        "revenue": 504.0
+      },
+      {
+        "date": "2026-11-12",
+        "product_id": "SKU-017",
+        "page_views": 150,
+        "add_to_carts": 25,
+        "orders": 10,
+        "revenue": 290.0
+      },
+      {
+        "date": "2026-11-12",
+        "product_id": "SKU-018",
+        "page_views": 130,
+        "add_to_carts": 18,
+        "orders": 7,
+        "revenue": 238.0
+      },
+      {
+        "date": "2026-11-12",
+        "product_id": "SKU-019",
+        "page_views": 144,
+        "add_to_carts": 24,
+        "orders": 12,
+        "revenue": 216.0
+      },
+      {
+        "date": "2026-11-12",
+        "product_id": "SKU-020",
+        "page_views": 142,
+        "add_to_carts": 19,
+        "orders": 7,
+        "revenue": 252.0
+      },
+      {
+        "date": "2026-11-13",
+        "product_id": "SKU-001",
+        "page_views": 426,
+        "add_to_carts": 71,
+        "orders": 32,
+        "revenue": 3168.0
+      },
+      {
+        "date": "2026-11-13",
+        "product_id": "SKU-002",
+        "page_views": 195,
+        "add_to_carts": 28,
+        "orders": 10,
+        "revenue": 790.0
+      },
+      {
+        "date": "2026-11-13",
+        "product_id": "SKU-003",
+        "page_views": 214,
+        "add_to_carts": 24,
+        "orders": 7,
+        "revenue": 1323.0
+      },
+      {
+        "date": "2026-11-13",
+        "product_id": "SKU-004",
+        "page_views": 168,
+        "add_to_carts": 22,
+        "orders": 8,
+        "revenue": 512.0
+      },
+      {
+        "date": "2026-11-13",
+        "product_id": "SKU-005",
+        "page_views": 144,
+        "add_to_carts": 17,
+        "orders": 6,
+        "revenue": 714.0
+      },
+      {
+        "date": "2026-11-13",
+        "product_id": "SKU-006",
+        "page_views": 121,
+        "add_to_carts": 18,
+        "orders": 7,
+        "revenue": 266.0
+      },
+      {
+        "date": "2026-11-13",
+        "product_id": "SKU-007",
+        "page_views": 90,
+        "add_to_carts": 16,
+        "orders": 7,
+        "revenue": 112.0
+      },
+      {
+        "date": "2026-11-13",
+        "product_id": "SKU-008",
+        "page_views": 450,
+        "add_to_carts": 81,
+        "orders": 36,
+        "revenue": 2664.0
+      },
+      {
+        "date": "2026-11-13",
+        "product_id": "SKU-009",
+        "page_views": 173,
+        "add_to_carts": 25,
+        "orders": 10,
+        "revenue": 490.0
+      },
+      {
+        "date": "2026-11-13",
+        "product_id": "SKU-010",
+        "page_views": 204,
+        "add_to_carts": 24,
+        "orders": 8,
+        "revenue": 1032.0
+      },
+      {
+        "date": "2026-11-13",
+        "product_id": "SKU-011",
+        "page_views": 176,
+        "add_to_carts": 25,
+        "orders": 9,
+        "revenue": 486.0
+      },
+      {
+        "date": "2026-11-13",
+        "product_id": "SKU-012",
+        "page_views": 149,
+        "add_to_carts": 20,
+        "orders": 8,
+        "revenue": 496.0
+      },
+      {
+        "date": "2026-11-13",
+        "product_id": "SKU-013",
+        "page_views": 140,
+        "add_to_carts": 22,
+        "orders": 8,
+        "revenue": 352.0
+      },
+      {
+        "date": "2026-11-13",
+        "product_id": "SKU-014",
+        "page_views": 380,
+        "add_to_carts": 62,
+        "orders": 30,
+        "revenue": 1740.0
+      },
+      {
+        "date": "2026-11-13",
+        "product_id": "SKU-015",
+        "page_views": 202,
+        "add_to_carts": 29,
+        "orders": 11,
+        "revenue": 748.0
+      },
+      {
+        "date": "2026-11-13",
+        "product_id": "SKU-016",
+        "page_views": 176,
+        "add_to_carts": 29,
+        "orders": 11,
+        "revenue": 462.0
+      },
+      {
+        "date": "2026-11-13",
+        "product_id": "SKU-017",
+        "page_views": 149,
+        "add_to_carts": 24,
+        "orders": 10,
+        "revenue": 290.0
+      },
+      {
+        "date": "2026-11-13",
+        "product_id": "SKU-018",
+        "page_views": 127,
+        "add_to_carts": 17,
+        "orders": 7,
+        "revenue": 238.0
+      },
+      {
+        "date": "2026-11-13",
+        "product_id": "SKU-019",
+        "page_views": 144,
+        "add_to_carts": 25,
+        "orders": 12,
+        "revenue": 216.0
+      },
+      {
+        "date": "2026-11-13",
+        "product_id": "SKU-020",
+        "page_views": 135,
+        "add_to_carts": 20,
+        "orders": 7,
+        "revenue": 252.0
+      },
+      {
+        "date": "2026-11-14",
+        "product_id": "SKU-001",
+        "page_views": 404,
+        "add_to_carts": 69,
+        "orders": 31,
+        "revenue": 3069.0
+      },
+      {
+        "date": "2026-11-14",
+        "product_id": "SKU-002",
+        "page_views": 195,
+        "add_to_carts": 28,
+        "orders": 10,
+        "revenue": 790.0
+      },
+      {
+        "date": "2026-11-14",
+        "product_id": "SKU-003",
+        "page_views": 215,
+        "add_to_carts": 24,
+        "orders": 7,
+        "revenue": 1323.0
+      },
+      {
+        "date": "2026-11-14",
+        "product_id": "SKU-004",
+        "page_views": 173,
+        "add_to_carts": 23,
+        "orders": 9,
+        "revenue": 576.0
+      },
+      {
+        "date": "2026-11-14",
+        "product_id": "SKU-005",
+        "page_views": 143,
+        "add_to_carts": 18,
+        "orders": 6,
+        "revenue": 714.0
+      },
+      {
+        "date": "2026-11-14",
+        "product_id": "SKU-006",
+        "page_views": 114,
+        "add_to_carts": 17,
+        "orders": 6,
+        "revenue": 228.0
+      },
+      {
+        "date": "2026-11-14",
+        "product_id": "SKU-007",
+        "page_views": 93,
+        "add_to_carts": 17,
+        "orders": 7,
+        "revenue": 112.0
+      },
+      {
+        "date": "2026-11-14",
+        "product_id": "SKU-008",
+        "page_views": 445,
+        "add_to_carts": 81,
+        "orders": 36,
+        "revenue": 2664.0
+      },
+      {
+        "date": "2026-11-14",
+        "product_id": "SKU-009",
+        "page_views": 166,
+        "add_to_carts": 24,
+        "orders": 9,
+        "revenue": 441.0
+      },
+      {
+        "date": "2026-11-14",
+        "product_id": "SKU-010",
+        "page_views": 197,
+        "add_to_carts": 22,
+        "orders": 7,
+        "revenue": 903.0
+      },
+      {
+        "date": "2026-11-14",
+        "product_id": "SKU-011",
+        "page_views": 182,
+        "add_to_carts": 26,
+        "orders": 10,
+        "revenue": 540.0
+      },
+      {
+        "date": "2026-11-14",
+        "product_id": "SKU-012",
+        "page_views": 159,
+        "add_to_carts": 20,
+        "orders": 7,
+        "revenue": 434.0
+      },
+      {
+        "date": "2026-11-14",
+        "product_id": "SKU-013",
+        "page_views": 140,
+        "add_to_carts": 23,
+        "orders": 9,
+        "revenue": 396.0
+      },
+      {
+        "date": "2026-11-14",
+        "product_id": "SKU-014",
+        "page_views": 369,
+        "add_to_carts": 61,
+        "orders": 29,
+        "revenue": 1682.0
+      },
+      {
+        "date": "2026-11-14",
+        "product_id": "SKU-015",
+        "page_views": 191,
+        "add_to_carts": 28,
+        "orders": 10,
+        "revenue": 680.0
+      },
+      {
+        "date": "2026-11-14",
+        "product_id": "SKU-016",
+        "page_views": 194,
+        "add_to_carts": 32,
+        "orders": 13,
+        "revenue": 546.0
+      },
+      {
+        "date": "2026-11-14",
+        "product_id": "SKU-017",
+        "page_views": 157,
+        "add_to_carts": 25,
+        "orders": 10,
+        "revenue": 290.0
+      },
+      {
+        "date": "2026-11-14",
+        "product_id": "SKU-018",
+        "page_views": 126,
+        "add_to_carts": 17,
+        "orders": 7,
+        "revenue": 238.0
+      },
+      {
+        "date": "2026-11-14",
+        "product_id": "SKU-019",
+        "page_views": 146,
+        "add_to_carts": 24,
+        "orders": 12,
+        "revenue": 216.0
+      },
+      {
+        "date": "2026-11-14",
+        "product_id": "SKU-020",
+        "page_views": 133,
+        "add_to_carts": 19,
+        "orders": 7,
+        "revenue": 252.0
+      },
+      {
+        "date": "2026-11-15",
+        "product_id": "SKU-001",
+        "page_views": 405,
+        "add_to_carts": 68,
+        "orders": 31,
+        "revenue": 3069.0
+      },
+      {
+        "date": "2026-11-15",
+        "product_id": "SKU-002",
+        "page_views": 189,
+        "add_to_carts": 28,
+        "orders": 10,
+        "revenue": 790.0
+      },
+      {
+        "date": "2026-11-15",
+        "product_id": "SKU-003",
+        "page_views": 206,
+        "add_to_carts": 23,
+        "orders": 7,
+        "revenue": 1323.0
+      },
+      {
+        "date": "2026-11-15",
+        "product_id": "SKU-004",
+        "page_views": 179,
+        "add_to_carts": 24,
+        "orders": 9,
+        "revenue": 576.0
+      },
+      {
+        "date": "2026-11-15",
+        "product_id": "SKU-005",
+        "page_views": 146,
+        "add_to_carts": 18,
+        "orders": 6,
+        "revenue": 714.0
+      },
+      {
+        "date": "2026-11-15",
+        "product_id": "SKU-006",
+        "page_views": 117,
+        "add_to_carts": 18,
+        "orders": 7,
+        "revenue": 266.0
+      },
+      {
+        "date": "2026-11-15",
+        "product_id": "SKU-007",
+        "page_views": 98,
+        "add_to_carts": 18,
+        "orders": 7,
+        "revenue": 112.0
+      },
+      {
+        "date": "2026-11-15",
+        "product_id": "SKU-008",
+        "page_views": 440,
+        "add_to_carts": 76,
+        "orders": 34,
+        "revenue": 2516.0
+      },
+      {
+        "date": "2026-11-15",
+        "product_id": "SKU-009",
+        "page_views": 158,
+        "add_to_carts": 21,
+        "orders": 8,
+        "revenue": 392.0
+      },
+      {
+        "date": "2026-11-15",
+        "product_id": "SKU-010",
+        "page_views": 206,
+        "add_to_carts": 25,
+        "orders": 8,
+        "revenue": 1032.0
+      },
+      {
+        "date": "2026-11-15",
+        "product_id": "SKU-011",
+        "page_views": 177,
+        "add_to_carts": 26,
+        "orders": 10,
+        "revenue": 540.0
+      },
+      {
+        "date": "2026-11-15",
+        "product_id": "SKU-012",
+        "page_views": 162,
+        "add_to_carts": 21,
+        "orders": 8,
+        "revenue": 496.0
+      },
+      {
+        "date": "2026-11-15",
+        "product_id": "SKU-013",
+        "page_views": 145,
+        "add_to_carts": 22,
+        "orders": 9,
+        "revenue": 396.0
+      },
+      {
+        "date": "2026-11-15",
+        "product_id": "SKU-014",
+        "page_views": 367,
+        "add_to_carts": 63,
+        "orders": 30,
+        "revenue": 1740.0
+      },
+      {
+        "date": "2026-11-15",
+        "product_id": "SKU-015",
+        "page_views": 200,
+        "add_to_carts": 29,
+        "orders": 11,
+        "revenue": 748.0
+      },
+      {
+        "date": "2026-11-15",
+        "product_id": "SKU-016",
+        "page_views": 180,
+        "add_to_carts": 30,
+        "orders": 12,
+        "revenue": 504.0
+      },
+      {
+        "date": "2026-11-15",
+        "product_id": "SKU-017",
+        "page_views": 152,
+        "add_to_carts": 25,
+        "orders": 10,
+        "revenue": 290.0
+      },
+      {
+        "date": "2026-11-15",
+        "product_id": "SKU-018",
+        "page_views": 125,
+        "add_to_carts": 18,
+        "orders": 7,
+        "revenue": 238.0
+      },
+      {
+        "date": "2026-11-15",
+        "product_id": "SKU-019",
+        "page_views": 144,
+        "add_to_carts": 24,
+        "orders": 12,
+        "revenue": 216.0
+      },
+      {
+        "date": "2026-11-15",
+        "product_id": "SKU-020",
+        "page_views": 138,
+        "add_to_carts": 20,
+        "orders": 7,
+        "revenue": 252.0
+      },
+      {
+        "date": "2026-11-16",
+        "product_id": "SKU-001",
+        "page_views": 416,
+        "add_to_carts": 73,
+        "orders": 33,
+        "revenue": 3267.0
+      },
+      {
+        "date": "2026-11-16",
+        "product_id": "SKU-002",
+        "page_views": 186,
+        "add_to_carts": 26,
+        "orders": 10,
+        "revenue": 790.0
+      },
+      {
+        "date": "2026-11-16",
+        "product_id": "SKU-003",
+        "page_views": 211,
+        "add_to_carts": 22,
+        "orders": 7,
+        "revenue": 1323.0
+      },
+      {
+        "date": "2026-11-16",
+        "product_id": "SKU-004",
+        "page_views": 173,
+        "add_to_carts": 22,
+        "orders": 8,
+        "revenue": 512.0
+      },
+      {
+        "date": "2026-11-16",
+        "product_id": "SKU-005",
+        "page_views": 138,
+        "add_to_carts": 16,
+        "orders": 6,
+        "revenue": 714.0
+      },
+      {
+        "date": "2026-11-16",
+        "product_id": "SKU-006",
+        "page_views": 114,
+        "add_to_carts": 17,
+        "orders": 6,
+        "revenue": 228.0
+      },
+      {
+        "date": "2026-11-16",
+        "product_id": "SKU-007",
+        "page_views": 96,
+        "add_to_carts": 17,
+        "orders": 7,
+        "revenue": 112.0
+      },
+      {
+        "date": "2026-11-16",
+        "product_id": "SKU-008",
+        "page_views": 430,
+        "add_to_carts": 77,
+        "orders": 35,
+        "revenue": 2590.0
+      },
+      {
+        "date": "2026-11-16",
+        "product_id": "SKU-009",
+        "page_views": 172,
+        "add_to_carts": 25,
+        "orders": 10,
+        "revenue": 490.0
+      },
+      {
+        "date": "2026-11-16",
+        "product_id": "SKU-010",
+        "page_views": 201,
+        "add_to_carts": 24,
+        "orders": 8,
+        "revenue": 1032.0
+      },
+      {
+        "date": "2026-11-16",
+        "product_id": "SKU-011",
+        "page_views": 181,
+        "add_to_carts": 27,
+        "orders": 10,
+        "revenue": 540.0
+      },
+      {
+        "date": "2026-11-16",
+        "product_id": "SKU-012",
+        "page_views": 157,
+        "add_to_carts": 21,
+        "orders": 8,
+        "revenue": 496.0
+      },
+      {
+        "date": "2026-11-16",
+        "product_id": "SKU-013",
+        "page_views": 137,
+        "add_to_carts": 21,
+        "orders": 8,
+        "revenue": 352.0
+      },
+      {
+        "date": "2026-11-16",
+        "product_id": "SKU-014",
+        "page_views": 351,
+        "add_to_carts": 60,
+        "orders": 29,
+        "revenue": 1682.0
+      },
+      {
+        "date": "2026-11-16",
+        "product_id": "SKU-015",
+        "page_views": 198,
+        "add_to_carts": 29,
+        "orders": 11,
+        "revenue": 748.0
+      },
+      {
+        "date": "2026-11-16",
+        "product_id": "SKU-016",
+        "page_views": 193,
+        "add_to_carts": 31,
+        "orders": 12,
+        "revenue": 504.0
+      },
+      {
+        "date": "2026-11-16",
+        "product_id": "SKU-017",
+        "page_views": 149,
+        "add_to_carts": 25,
+        "orders": 10,
+        "revenue": 290.0
+      },
+      {
+        "date": "2026-11-16",
+        "product_id": "SKU-018",
+        "page_views": 119,
+        "add_to_carts": 16,
+        "orders": 6,
+        "revenue": 204.0
+      },
+      {
+        "date": "2026-11-16",
+        "product_id": "SKU-019",
+        "page_views": 142,
+        "add_to_carts": 25,
+        "orders": 13,
+        "revenue": 234.0
+      },
+      {
+        "date": "2026-11-16",
+        "product_id": "SKU-020",
+        "page_views": 138,
+        "add_to_carts": 18,
+        "orders": 7,
+        "revenue": 252.0
+      },
+      {
+        "date": "2026-11-17",
+        "product_id": "SKU-001",
+        "page_views": 423,
+        "add_to_carts": 73,
+        "orders": 33,
+        "revenue": 3267.0
+      },
+      {
+        "date": "2026-11-17",
+        "product_id": "SKU-002",
+        "page_views": 190,
+        "add_to_carts": 26,
+        "orders": 10,
+        "revenue": 790.0
+      },
+      {
+        "date": "2026-11-17",
+        "product_id": "SKU-003",
+        "page_views": 213,
+        "add_to_carts": 24,
+        "orders": 7,
+        "revenue": 1323.0
+      },
+      {
+        "date": "2026-11-17",
+        "product_id": "SKU-004",
+        "page_views": 170,
+        "add_to_carts": 22,
+        "orders": 8,
+        "revenue": 512.0
+      },
+      {
+        "date": "2026-11-17",
+        "product_id": "SKU-005",
+        "page_views": 148,
+        "add_to_carts": 17,
+        "orders": 6,
+        "revenue": 714.0
+      },
+      {
+        "date": "2026-11-17",
+        "product_id": "SKU-006",
+        "page_views": 111,
+        "add_to_carts": 17,
+        "orders": 6,
+        "revenue": 228.0
+      },
+      {
+        "date": "2026-11-17",
+        "product_id": "SKU-007",
+        "page_views": 93,
+        "add_to_carts": 17,
+        "orders": 7,
+        "revenue": 112.0
+      },
+      {
+        "date": "2026-11-17",
+        "product_id": "SKU-008",
+        "page_views": 416,
+        "add_to_carts": 73,
+        "orders": 33,
+        "revenue": 2442.0
+      },
+      {
+        "date": "2026-11-17",
+        "product_id": "SKU-009",
+        "page_views": 159,
+        "add_to_carts": 22,
+        "orders": 9,
+        "revenue": 441.0
+      },
+      {
+        "date": "2026-11-17",
+        "product_id": "SKU-010",
+        "page_views": 207,
+        "add_to_carts": 25,
+        "orders": 8,
+        "revenue": 1032.0
+      },
+      {
+        "date": "2026-11-17",
+        "product_id": "SKU-011",
+        "page_views": 183,
+        "add_to_carts": 29,
+        "orders": 11,
+        "revenue": 594.0
+      },
+      {
+        "date": "2026-11-17",
+        "product_id": "SKU-012",
+        "page_views": 161,
+        "add_to_carts": 21,
+        "orders": 8,
+        "revenue": 496.0
+      },
+      {
+        "date": "2026-11-17",
+        "product_id": "SKU-013",
+        "page_views": 134,
+        "add_to_carts": 21,
+        "orders": 8,
+        "revenue": 352.0
+      },
+      {
+        "date": "2026-11-17",
+        "product_id": "SKU-014",
+        "page_views": 371,
+        "add_to_carts": 60,
+        "orders": 29,
+        "revenue": 1682.0
+      },
+      {
+        "date": "2026-11-17",
+        "product_id": "SKU-015",
+        "page_views": 200,
+        "add_to_carts": 28,
+        "orders": 10,
+        "revenue": 680.0
+      },
+      {
+        "date": "2026-11-17",
+        "product_id": "SKU-016",
+        "page_views": 184,
+        "add_to_carts": 29,
+        "orders": 11,
+        "revenue": 462.0
+      },
+      {
+        "date": "2026-11-17",
+        "product_id": "SKU-017",
+        "page_views": 150,
+        "add_to_carts": 23,
+        "orders": 9,
+        "revenue": 261.0
+      },
+      {
+        "date": "2026-11-17",
+        "product_id": "SKU-018",
+        "page_views": 119,
+        "add_to_carts": 16,
+        "orders": 6,
+        "revenue": 204.0
+      },
+      {
+        "date": "2026-11-17",
+        "product_id": "SKU-019",
+        "page_views": 135,
+        "add_to_carts": 23,
+        "orders": 11,
+        "revenue": 198.0
+      },
+      {
+        "date": "2026-11-17",
+        "product_id": "SKU-020",
+        "page_views": 137,
+        "add_to_carts": 20,
+        "orders": 7,
+        "revenue": 252.0
+      },
+      {
+        "date": "2026-11-18",
+        "product_id": "SKU-001",
+        "page_views": 415,
+        "add_to_carts": 70,
+        "orders": 31,
+        "revenue": 3069.0
+      },
+      {
+        "date": "2026-11-18",
+        "product_id": "SKU-002",
+        "page_views": 192,
+        "add_to_carts": 27,
+        "orders": 10,
+        "revenue": 790.0
+      },
+      {
+        "date": "2026-11-18",
+        "product_id": "SKU-003",
+        "page_views": 203,
+        "add_to_carts": 23,
+        "orders": 7,
+        "revenue": 1323.0
+      },
+      {
+        "date": "2026-11-18",
+        "product_id": "SKU-004",
+        "page_views": 173,
+        "add_to_carts": 23,
+        "orders": 9,
+        "revenue": 576.0
+      },
+      {
+        "date": "2026-11-18",
+        "product_id": "SKU-005",
+        "page_views": 140,
+        "add_to_carts": 17,
+        "orders": 6,
+        "revenue": 714.0
+      },
+      {
+        "date": "2026-11-18",
+        "product_id": "SKU-006",
+        "page_views": 116,
+        "add_to_carts": 18,
+        "orders": 6,
+        "revenue": 228.0
+      },
+      {
+        "date": "2026-11-18",
+        "product_id": "SKU-007",
+        "page_views": 94,
+        "add_to_carts": 16,
+        "orders": 7,
+        "revenue": 112.0
+      },
+      {
+        "date": "2026-11-18",
+        "product_id": "SKU-008",
+        "page_views": 434,
+        "add_to_carts": 77,
+        "orders": 35,
+        "revenue": 2590.0
+      },
+      {
+        "date": "2026-11-18",
+        "product_id": "SKU-009",
+        "page_views": 157,
+        "add_to_carts": 22,
+        "orders": 9,
+        "revenue": 441.0
+      },
+      {
+        "date": "2026-11-18",
+        "product_id": "SKU-010",
+        "page_views": 198,
+        "add_to_carts": 23,
+        "orders": 8,
+        "revenue": 1032.0
+      },
+      {
+        "date": "2026-11-18",
+        "product_id": "SKU-011",
+        "page_views": 173,
+        "add_to_carts": 26,
+        "orders": 10,
+        "revenue": 540.0
+      },
+      {
+        "date": "2026-11-18",
+        "product_id": "SKU-012",
+        "page_views": 162,
+        "add_to_carts": 22,
+        "orders": 8,
+        "revenue": 496.0
+      },
+      {
+        "date": "2026-11-18",
+        "product_id": "SKU-013",
+        "page_views": 142,
+        "add_to_carts": 22,
+        "orders": 8,
+        "revenue": 352.0
+      },
+      {
+        "date": "2026-11-18",
+        "product_id": "SKU-014",
+        "page_views": 382,
+        "add_to_carts": 67,
+        "orders": 32,
+        "revenue": 1856.0
+      },
+      {
+        "date": "2026-11-18",
+        "product_id": "SKU-015",
+        "page_views": 197,
+        "add_to_carts": 27,
+        "orders": 10,
+        "revenue": 680.0
+      },
+      {
+        "date": "2026-11-18",
+        "product_id": "SKU-016",
+        "page_views": 189,
+        "add_to_carts": 30,
+        "orders": 12,
+        "revenue": 504.0
+      },
+      {
+        "date": "2026-11-18",
+        "product_id": "SKU-017",
+        "page_views": 150,
+        "add_to_carts": 25,
+        "orders": 10,
+        "revenue": 290.0
+      },
+      {
+        "date": "2026-11-18",
+        "product_id": "SKU-018",
+        "page_views": 126,
+        "add_to_carts": 18,
+        "orders": 7,
+        "revenue": 238.0
+      },
+      {
+        "date": "2026-11-18",
+        "product_id": "SKU-019",
+        "page_views": 139,
+        "add_to_carts": 23,
+        "orders": 12,
+        "revenue": 216.0
+      },
+      {
+        "date": "2026-11-18",
+        "product_id": "SKU-020",
+        "page_views": 139,
+        "add_to_carts": 19,
+        "orders": 7,
+        "revenue": 252.0
+      },
+      {
+        "date": "2026-11-19",
+        "product_id": "SKU-001",
+        "page_views": 437,
+        "add_to_carts": 76,
+        "orders": 34,
+        "revenue": 3366.0
+      },
+      {
+        "date": "2026-11-19",
+        "product_id": "SKU-002",
+        "page_views": 196,
+        "add_to_carts": 29,
+        "orders": 11,
+        "revenue": 869.0
+      },
+      {
+        "date": "2026-11-19",
+        "product_id": "SKU-003",
+        "page_views": 200,
+        "add_to_carts": 21,
+        "orders": 6,
+        "revenue": 1134.0
+      },
+      {
+        "date": "2026-11-19",
+        "product_id": "SKU-004",
+        "page_views": 180,
+        "add_to_carts": 22,
+        "orders": 8,
+        "revenue": 512.0
+      },
+      {
+        "date": "2026-11-19",
+        "product_id": "SKU-005",
+        "page_views": 145,
+        "add_to_carts": 17,
+        "orders": 6,
+        "revenue": 714.0
+      },
+      {
+        "date": "2026-11-19",
+        "product_id": "SKU-006",
+        "page_views": 114,
+        "add_to_carts": 17,
+        "orders": 6,
+        "revenue": 228.0
+      },
+      {
+        "date": "2026-11-19",
+        "product_id": "SKU-007",
+        "page_views": 99,
+        "add_to_carts": 18,
+        "orders": 7,
+        "revenue": 112.0
+      },
+      {
+        "date": "2026-11-19",
+        "product_id": "SKU-008",
+        "page_views": 442,
+        "add_to_carts": 77,
+        "orders": 34,
+        "revenue": 2516.0
+      },
+      {
+        "date": "2026-11-19",
+        "product_id": "SKU-009",
+        "page_views": 159,
+        "add_to_carts": 22,
+        "orders": 9,
+        "revenue": 441.0
+      },
+      {
+        "date": "2026-11-19",
+        "product_id": "SKU-010",
+        "page_views": 206,
+        "add_to_carts": 25,
+        "orders": 8,
+        "revenue": 1032.0
+      },
+      {
+        "date": "2026-11-19",
+        "product_id": "SKU-011",
+        "page_views": 183,
+        "add_to_carts": 28,
+        "orders": 10,
+        "revenue": 540.0
+      },
+      {
+        "date": "2026-11-19",
+        "product_id": "SKU-012",
+        "page_views": 158,
+        "add_to_carts": 21,
+        "orders": 8,
+        "revenue": 496.0
+      },
+      {
+        "date": "2026-11-19",
+        "product_id": "SKU-013",
+        "page_views": 145,
+        "add_to_carts": 24,
+        "orders": 9,
+        "revenue": 396.0
+      },
+      {
+        "date": "2026-11-19",
+        "product_id": "SKU-014",
+        "page_views": 375,
+        "add_to_carts": 65,
+        "orders": 31,
+        "revenue": 1798.0
+      },
+      {
+        "date": "2026-11-19",
+        "product_id": "SKU-015",
+        "page_views": 194,
+        "add_to_carts": 27,
+        "orders": 10,
+        "revenue": 680.0
+      },
+      {
+        "date": "2026-11-19",
+        "product_id": "SKU-016",
+        "page_views": 194,
+        "add_to_carts": 31,
+        "orders": 12,
+        "revenue": 504.0
+      },
+      {
+        "date": "2026-11-19",
+        "product_id": "SKU-017",
+        "page_views": 146,
+        "add_to_carts": 24,
+        "orders": 10,
+        "revenue": 290.0
+      },
+      {
+        "date": "2026-11-19",
+        "product_id": "SKU-018",
+        "page_views": 122,
+        "add_to_carts": 18,
+        "orders": 7,
+        "revenue": 238.0
+      },
+      {
+        "date": "2026-11-19",
+        "product_id": "SKU-019",
+        "page_views": 136,
+        "add_to_carts": 23,
+        "orders": 12,
+        "revenue": 216.0
+      },
+      {
+        "date": "2026-11-19",
+        "product_id": "SKU-020",
+        "page_views": 138,
+        "add_to_carts": 19,
+        "orders": 7,
+        "revenue": 252.0
+      },
+      {
+        "date": "2026-11-20",
+        "product_id": "SKU-001",
+        "page_views": 411,
+        "add_to_carts": 20,
+        "orders": 7,
+        "revenue": 973.0
+      },
+      {
+        "date": "2026-11-20",
+        "product_id": "SKU-002",
+        "page_views": 194,
+        "add_to_carts": 28,
+        "orders": 10,
+        "revenue": 790.0
+      },
+      {
+        "date": "2026-11-20",
+        "product_id": "SKU-003",
+        "page_views": 208,
+        "add_to_carts": 22,
+        "orders": 7,
+        "revenue": 1323.0
+      },
+      {
+        "date": "2026-11-20",
+        "product_id": "SKU-004",
+        "page_views": 171,
+        "add_to_carts": 23,
+        "orders": 8,
+        "revenue": 512.0
+      },
+      {
+        "date": "2026-11-20",
+        "product_id": "SKU-005",
+        "page_views": 138,
+        "add_to_carts": 17,
+        "orders": 6,
+        "revenue": 714.0
+      },
+      {
+        "date": "2026-11-20",
+        "product_id": "SKU-006",
+        "page_views": 117,
+        "add_to_carts": 17,
+        "orders": 6,
+        "revenue": 228.0
+      },
+      {
+        "date": "2026-11-20",
+        "product_id": "SKU-007",
+        "page_views": 99,
+        "add_to_carts": 17,
+        "orders": 7,
+        "revenue": 112.0
+      },
+      {
+        "date": "2026-11-20",
+        "product_id": "SKU-008",
+        "page_views": 414,
+        "add_to_carts": 76,
+        "orders": 34,
+        "revenue": 2516.0
+      },
+      {
+        "date": "2026-11-20",
+        "product_id": "SKU-009",
+        "page_views": 158,
+        "add_to_carts": 22,
+        "orders": 8,
+        "revenue": 392.0
+      },
+      {
+        "date": "2026-11-20",
+        "product_id": "SKU-010",
+        "page_views": 206,
+        "add_to_carts": 24,
+        "orders": 8,
+        "revenue": 1032.0
+      },
+      {
+        "date": "2026-11-20",
+        "product_id": "SKU-011",
+        "page_views": 179,
+        "add_to_carts": 28,
+        "orders": 11,
+        "revenue": 594.0
+      },
+      {
+        "date": "2026-11-20",
+        "product_id": "SKU-012",
+        "page_views": 160,
+        "add_to_carts": 21,
+        "orders": 8,
+        "revenue": 496.0
+      },
+      {
+        "date": "2026-11-20",
+        "product_id": "SKU-013",
+        "page_views": 134,
+        "add_to_carts": 21,
+        "orders": 8,
+        "revenue": 352.0
+      },
+      {
+        "date": "2026-11-20",
+        "product_id": "SKU-014",
+        "page_views": 380,
+        "add_to_carts": 63,
+        "orders": 30,
+        "revenue": 1740.0
+      },
+      {
+        "date": "2026-11-20",
+        "product_id": "SKU-015",
+        "page_views": 202,
+        "add_to_carts": 28,
+        "orders": 11,
+        "revenue": 748.0
+      },
+      {
+        "date": "2026-11-20",
+        "product_id": "SKU-016",
+        "page_views": 182,
+        "add_to_carts": 28,
+        "orders": 11,
+        "revenue": 462.0
+      },
+      {
+        "date": "2026-11-20",
+        "product_id": "SKU-017",
+        "page_views": 156,
+        "add_to_carts": 25,
+        "orders": 10,
+        "revenue": 290.0
+      },
+      {
+        "date": "2026-11-20",
+        "product_id": "SKU-018",
+        "page_views": 125,
+        "add_to_carts": 18,
+        "orders": 7,
+        "revenue": 238.0
+      },
+      {
+        "date": "2026-11-20",
+        "product_id": "SKU-019",
+        "page_views": 147,
+        "add_to_carts": 25,
+        "orders": 12,
+        "revenue": 216.0
+      },
+      {
+        "date": "2026-11-20",
+        "product_id": "SKU-020",
+        "page_views": 128,
+        "add_to_carts": 18,
+        "orders": 7,
+        "revenue": 252.0
+      },
+      {
+        "date": "2026-11-21",
+        "product_id": "SKU-001",
+        "page_views": 419,
+        "add_to_carts": 20,
+        "orders": 7,
+        "revenue": 973.0
+      },
+      {
+        "date": "2026-11-21",
+        "product_id": "SKU-002",
+        "page_views": 192,
+        "add_to_carts": 28,
+        "orders": 10,
+        "revenue": 790.0
+      },
+      {
+        "date": "2026-11-21",
+        "product_id": "SKU-003",
+        "page_views": 213,
+        "add_to_carts": 24,
+        "orders": 7,
+        "revenue": 1323.0
+      },
+      {
+        "date": "2026-11-21",
+        "product_id": "SKU-004",
+        "page_views": 170,
+        "add_to_carts": 23,
+        "orders": 8,
+        "revenue": 512.0
+      },
+      {
+        "date": "2026-11-21",
+        "product_id": "SKU-005",
+        "page_views": 150,
+        "add_to_carts": 17,
+        "orders": 6,
+        "revenue": 714.0
+      },
+      {
+        "date": "2026-11-21",
+        "product_id": "SKU-006",
+        "page_views": 117,
+        "add_to_carts": 18,
+        "orders": 6,
+        "revenue": 228.0
+      },
+      {
+        "date": "2026-11-21",
+        "product_id": "SKU-007",
+        "page_views": 91,
+        "add_to_carts": 16,
+        "orders": 7,
+        "revenue": 112.0
+      },
+      {
+        "date": "2026-11-21",
+        "product_id": "SKU-008",
+        "page_views": 437,
+        "add_to_carts": 75,
+        "orders": 34,
+        "revenue": 2516.0
+      },
+      {
+        "date": "2026-11-21",
+        "product_id": "SKU-009",
+        "page_views": 161,
+        "add_to_carts": 22,
+        "orders": 9,
+        "revenue": 441.0
+      },
+      {
+        "date": "2026-11-21",
+        "product_id": "SKU-010",
+        "page_views": 210,
+        "add_to_carts": 25,
+        "orders": 8,
+        "revenue": 1032.0
+      },
+      {
+        "date": "2026-11-21",
+        "product_id": "SKU-011",
+        "page_views": 182,
+        "add_to_carts": 27,
+        "orders": 10,
+        "revenue": 540.0
+      },
+      {
+        "date": "2026-11-21",
+        "product_id": "SKU-012",
+        "page_views": 152,
+        "add_to_carts": 20,
+        "orders": 8,
+        "revenue": 496.0
+      },
+      {
+        "date": "2026-11-21",
+        "product_id": "SKU-013",
+        "page_views": 137,
+        "add_to_carts": 22,
+        "orders": 9,
+        "revenue": 396.0
+      },
+      {
+        "date": "2026-11-21",
+        "product_id": "SKU-014",
+        "page_views": 353,
+        "add_to_carts": 60,
+        "orders": 29,
+        "revenue": 1682.0
+      },
+      {
+        "date": "2026-11-21",
+        "product_id": "SKU-015",
+        "page_views": 191,
+        "add_to_carts": 26,
+        "orders": 10,
+        "revenue": 680.0
+      },
+      {
+        "date": "2026-11-21",
+        "product_id": "SKU-016",
+        "page_views": 189,
+        "add_to_carts": 31,
+        "orders": 12,
+        "revenue": 504.0
+      },
+      {
+        "date": "2026-11-21",
+        "product_id": "SKU-017",
+        "page_views": 155,
+        "add_to_carts": 26,
+        "orders": 11,
+        "revenue": 319.0
+      },
+      {
+        "date": "2026-11-21",
+        "product_id": "SKU-018",
+        "page_views": 125,
+        "add_to_carts": 17,
+        "orders": 7,
+        "revenue": 238.0
+      },
+      {
+        "date": "2026-11-21",
+        "product_id": "SKU-019",
+        "page_views": 138,
+        "add_to_carts": 24,
+        "orders": 12,
+        "revenue": 216.0
+      },
+      {
+        "date": "2026-11-21",
+        "product_id": "SKU-020",
+        "page_views": 132,
+        "add_to_carts": 18,
+        "orders": 7,
+        "revenue": 252.0
+      },
+      {
+        "date": "2026-11-22",
+        "product_id": "SKU-001",
+        "page_views": 408,
+        "add_to_carts": 20,
+        "orders": 7,
+        "revenue": 973.0
+      },
+      {
+        "date": "2026-11-22",
+        "product_id": "SKU-002",
+        "page_views": 201,
+        "add_to_carts": 29,
+        "orders": 11,
+        "revenue": 869.0
+      },
+      {
+        "date": "2026-11-22",
+        "product_id": "SKU-003",
+        "page_views": 226,
+        "add_to_carts": 24,
+        "orders": 7,
+        "revenue": 1323.0
+      },
+      {
+        "date": "2026-11-22",
+        "product_id": "SKU-004",
+        "page_views": 190,
+        "add_to_carts": 26,
+        "orders": 9,
+        "revenue": 576.0
+      },
+      {
+        "date": "2026-11-22",
+        "product_id": "SKU-005",
+        "page_views": 159,
+        "add_to_carts": 19,
+        "orders": 7,
+        "revenue": 833.0
+      },
+      {
+        "date": "2026-11-22",
+        "product_id": "SKU-006",
+        "page_views": 122,
+        "add_to_carts": 18,
+        "orders": 7,
+        "revenue": 266.0
+      },
+      {
+        "date": "2026-11-22",
+        "product_id": "SKU-007",
+        "page_views": 107,
+        "add_to_carts": 19,
+        "orders": 8,
+        "revenue": 128.0
+      },
+      {
+        "date": "2026-11-22",
+        "product_id": "SKU-008",
+        "page_views": 443,
+        "add_to_carts": 76,
+        "orders": 34,
+        "revenue": 2516.0
+      },
+      {
+        "date": "2026-11-22",
+        "product_id": "SKU-009",
+        "page_views": 176,
+        "add_to_carts": 24,
+        "orders": 9,
+        "revenue": 441.0
+      },
+      {
+        "date": "2026-11-22",
+        "product_id": "SKU-010",
+        "page_views": 230,
+        "add_to_carts": 29,
+        "orders": 9,
+        "revenue": 1161.0
+      },
+      {
+        "date": "2026-11-22",
+        "product_id": "SKU-011",
+        "page_views": 209,
+        "add_to_carts": 32,
+        "orders": 12,
+        "revenue": 648.0
+      },
+      {
+        "date": "2026-11-22",
+        "product_id": "SKU-012",
+        "page_views": 178,
+        "add_to_carts": 23,
+        "orders": 9,
+        "revenue": 558.0
+      },
+      {
+        "date": "2026-11-22",
+        "product_id": "SKU-013",
+        "page_views": 151,
+        "add_to_carts": 24,
+        "orders": 9,
+        "revenue": 396.0
+      },
+      {
+        "date": "2026-11-22",
+        "product_id": "SKU-014",
+        "page_views": 0,
+        "add_to_carts": 0,
+        "orders": 0,
+        "revenue": 0.0
+      },
+      {
+        "date": "2026-11-22",
+        "product_id": "SKU-015",
+        "page_views": 208,
+        "add_to_carts": 28,
+        "orders": 11,
+        "revenue": 748.0
+      },
+      {
+        "date": "2026-11-22",
+        "product_id": "SKU-016",
+        "page_views": 205,
+        "add_to_carts": 32,
+        "orders": 12,
+        "revenue": 504.0
+      },
+      {
+        "date": "2026-11-22",
+        "product_id": "SKU-017",
+        "page_views": 165,
+        "add_to_carts": 26,
+        "orders": 10,
+        "revenue": 290.0
+      },
+      {
+        "date": "2026-11-22",
+        "product_id": "SKU-018",
+        "page_views": 139,
+        "add_to_carts": 19,
+        "orders": 7,
+        "revenue": 238.0
+      },
+      {
+        "date": "2026-11-22",
+        "product_id": "SKU-019",
+        "page_views": 153,
+        "add_to_carts": 25,
+        "orders": 12,
+        "revenue": 216.0
+      },
+      {
+        "date": "2026-11-22",
+        "product_id": "SKU-020",
+        "page_views": 146,
+        "add_to_carts": 21,
+        "orders": 8,
+        "revenue": 288.0
+      },
+      {
+        "date": "2026-11-23",
+        "product_id": "SKU-001",
+        "page_views": 419,
+        "add_to_carts": 20,
+        "orders": 7,
+        "revenue": 973.0
+      },
+      {
+        "date": "2026-11-23",
+        "product_id": "SKU-002",
+        "page_views": 210,
+        "add_to_carts": 28,
+        "orders": 10,
+        "revenue": 790.0
+      },
+      {
+        "date": "2026-11-23",
+        "product_id": "SKU-003",
+        "page_views": 236,
+        "add_to_carts": 26,
+        "orders": 8,
+        "revenue": 1512.0
+      },
+      {
+        "date": "2026-11-23",
+        "product_id": "SKU-004",
+        "page_views": 201,
+        "add_to_carts": 25,
+        "orders": 9,
+        "revenue": 576.0
+      },
+      {
+        "date": "2026-11-23",
+        "product_id": "SKU-005",
+        "page_views": 153,
+        "add_to_carts": 18,
+        "orders": 6,
+        "revenue": 714.0
+      },
+      {
+        "date": "2026-11-23",
+        "product_id": "SKU-006",
+        "page_views": 126,
+        "add_to_carts": 19,
+        "orders": 7,
+        "revenue": 266.0
+      },
+      {
+        "date": "2026-11-23",
+        "product_id": "SKU-007",
+        "page_views": 106,
+        "add_to_carts": 20,
+        "orders": 8,
+        "revenue": 128.0
+      },
+      {
+        "date": "2026-11-23",
+        "product_id": "SKU-008",
+        "page_views": 456,
+        "add_to_carts": 80,
+        "orders": 36,
+        "revenue": 2664.0
+      },
+      {
+        "date": "2026-11-23",
+        "product_id": "SKU-009",
+        "page_views": 185,
+        "add_to_carts": 25,
+        "orders": 10,
+        "revenue": 490.0
+      },
+      {
+        "date": "2026-11-23",
+        "product_id": "SKU-010",
+        "page_views": 234,
+        "add_to_carts": 27,
+        "orders": 9,
+        "revenue": 1161.0
+      },
+      {
+        "date": "2026-11-23",
+        "product_id": "SKU-011",
+        "page_views": 194,
+        "add_to_carts": 28,
+        "orders": 10,
+        "revenue": 540.0
+      },
+      {
+        "date": "2026-11-23",
+        "product_id": "SKU-012",
+        "page_views": 173,
+        "add_to_carts": 23,
+        "orders": 9,
+        "revenue": 558.0
+      },
+      {
+        "date": "2026-11-23",
+        "product_id": "SKU-013",
+        "page_views": 161,
+        "add_to_carts": 26,
+        "orders": 10,
+        "revenue": 440.0
+      },
+      {
+        "date": "2026-11-23",
+        "product_id": "SKU-014",
+        "page_views": 0,
+        "add_to_carts": 0,
+        "orders": 0,
+        "revenue": 0.0
+      },
+      {
+        "date": "2026-11-23",
+        "product_id": "SKU-015",
+        "page_views": 208,
+        "add_to_carts": 30,
+        "orders": 11,
+        "revenue": 748.0
+      },
+      {
+        "date": "2026-11-23",
+        "product_id": "SKU-016",
+        "page_views": 198,
+        "add_to_carts": 31,
+        "orders": 12,
+        "revenue": 504.0
+      },
+      {
+        "date": "2026-11-23",
+        "product_id": "SKU-017",
+        "page_views": 174,
+        "add_to_carts": 26,
+        "orders": 11,
+        "revenue": 319.0
+      },
+      {
+        "date": "2026-11-23",
+        "product_id": "SKU-018",
+        "page_views": 142,
+        "add_to_carts": 21,
+        "orders": 8,
+        "revenue": 272.0
+      },
+      {
+        "date": "2026-11-23",
+        "product_id": "SKU-019",
+        "page_views": 158,
+        "add_to_carts": 26,
+        "orders": 13,
+        "revenue": 234.0
+      },
+      {
+        "date": "2026-11-23",
+        "product_id": "SKU-020",
+        "page_views": 152,
+        "add_to_carts": 20,
+        "orders": 8,
+        "revenue": 288.0
+      },
+      {
+        "date": "2026-11-24",
+        "product_id": "SKU-001",
+        "page_views": 428,
+        "add_to_carts": 21,
+        "orders": 7,
+        "revenue": 973.0
+      },
+      {
+        "date": "2026-11-24",
+        "product_id": "SKU-002",
+        "page_views": 206,
+        "add_to_carts": 28,
+        "orders": 10,
+        "revenue": 790.0
+      },
+      {
+        "date": "2026-11-24",
+        "product_id": "SKU-003",
+        "page_views": 240,
+        "add_to_carts": 25,
+        "orders": 8,
+        "revenue": 1512.0
+      },
+      {
+        "date": "2026-11-24",
+        "product_id": "SKU-004",
+        "page_views": 185,
+        "add_to_carts": 25,
+        "orders": 9,
+        "revenue": 576.0
+      },
+      {
+        "date": "2026-11-24",
+        "product_id": "SKU-005",
+        "page_views": 158,
+        "add_to_carts": 19,
+        "orders": 7,
+        "revenue": 833.0
+      },
+      {
+        "date": "2026-11-24",
+        "product_id": "SKU-006",
+        "page_views": 125,
+        "add_to_carts": 19,
+        "orders": 7,
+        "revenue": 266.0
+      },
+      {
+        "date": "2026-11-24",
+        "product_id": "SKU-007",
+        "page_views": 101,
+        "add_to_carts": 19,
+        "orders": 8,
+        "revenue": 128.0
+      },
+      {
+        "date": "2026-11-24",
+        "product_id": "SKU-008",
+        "page_views": 449,
+        "add_to_carts": 84,
+        "orders": 38,
+        "revenue": 2812.0
+      },
+      {
+        "date": "2026-11-24",
+        "product_id": "SKU-009",
+        "page_views": 176,
+        "add_to_carts": 26,
+        "orders": 10,
+        "revenue": 490.0
+      },
+      {
+        "date": "2026-11-24",
+        "product_id": "SKU-010",
+        "page_views": 220,
+        "add_to_carts": 26,
+        "orders": 8,
+        "revenue": 1032.0
+      },
+      {
+        "date": "2026-11-24",
+        "product_id": "SKU-011",
+        "page_views": 194,
+        "add_to_carts": 28,
+        "orders": 10,
+        "revenue": 540.0
+      },
+      {
+        "date": "2026-11-24",
+        "product_id": "SKU-012",
+        "page_views": 167,
+        "add_to_carts": 22,
+        "orders": 8,
+        "revenue": 496.0
+      },
+      {
+        "date": "2026-11-24",
+        "product_id": "SKU-013",
+        "page_views": 152,
+        "add_to_carts": 24,
+        "orders": 9,
+        "revenue": 396.0
+      },
+      {
+        "date": "2026-11-24",
+        "product_id": "SKU-014",
+        "page_views": 0,
+        "add_to_carts": 0,
+        "orders": 0,
+        "revenue": 0.0
+      },
+      {
+        "date": "2026-11-24",
+        "product_id": "SKU-015",
+        "page_views": 212,
+        "add_to_carts": 29,
+        "orders": 11,
+        "revenue": 748.0
+      },
+      {
+        "date": "2026-11-24",
+        "product_id": "SKU-016",
+        "page_views": 211,
+        "add_to_carts": 34,
+        "orders": 13,
+        "revenue": 546.0
+      },
+      {
+        "date": "2026-11-24",
+        "product_id": "SKU-017",
+        "page_views": 166,
+        "add_to_carts": 27,
+        "orders": 11,
+        "revenue": 319.0
+      },
+      {
+        "date": "2026-11-24",
+        "product_id": "SKU-018",
+        "page_views": 138,
+        "add_to_carts": 20,
+        "orders": 8,
+        "revenue": 272.0
+      },
+      {
+        "date": "2026-11-24",
+        "product_id": "SKU-019",
+        "page_views": 155,
+        "add_to_carts": 27,
+        "orders": 14,
+        "revenue": 252.0
+      },
+      {
+        "date": "2026-11-24",
+        "product_id": "SKU-020",
+        "page_views": 152,
+        "add_to_carts": 21,
+        "orders": 8,
+        "revenue": 288.0
+      },
+      {
+        "date": "2026-11-25",
+        "product_id": "SKU-001",
+        "page_views": 419,
+        "add_to_carts": 20,
+        "orders": 7,
+        "revenue": 973.0
+      },
+      {
+        "date": "2026-11-25",
+        "product_id": "SKU-002",
+        "page_views": 201,
+        "add_to_carts": 28,
+        "orders": 10,
+        "revenue": 790.0
+      },
+      {
+        "date": "2026-11-25",
+        "product_id": "SKU-003",
+        "page_views": 224,
+        "add_to_carts": 25,
+        "orders": 7,
+        "revenue": 1323.0
+      },
+      {
+        "date": "2026-11-25",
+        "product_id": "SKU-004",
+        "page_views": 194,
+        "add_to_carts": 25,
+        "orders": 9,
+        "revenue": 576.0
+      },
+      {
+        "date": "2026-11-25",
+        "product_id": "SKU-005",
+        "page_views": 161,
+        "add_to_carts": 19,
+        "orders": 7,
+        "revenue": 833.0
+      },
+      {
+        "date": "2026-11-25",
+        "product_id": "SKU-006",
+        "page_views": 131,
+        "add_to_carts": 19,
+        "orders": 7,
+        "revenue": 266.0
+      },
+      {
+        "date": "2026-11-25",
+        "product_id": "SKU-007",
+        "page_views": 104,
+        "add_to_carts": 18,
+        "orders": 7,
+        "revenue": 112.0
+      },
+      {
+        "date": "2026-11-25",
+        "product_id": "SKU-008",
+        "page_views": 445,
+        "add_to_carts": 79,
+        "orders": 35,
+        "revenue": 2590.0
+      },
+      {
+        "date": "2026-11-25",
+        "product_id": "SKU-009",
+        "page_views": 190,
+        "add_to_carts": 27,
+        "orders": 10,
+        "revenue": 490.0
+      },
+      {
+        "date": "2026-11-25",
+        "product_id": "SKU-010",
+        "page_views": 223,
+        "add_to_carts": 26,
+        "orders": 9,
+        "revenue": 1161.0
+      },
+      {
+        "date": "2026-11-25",
+        "product_id": "SKU-011",
+        "page_views": 200,
+        "add_to_carts": 30,
+        "orders": 11,
+        "revenue": 594.0
+      },
+      {
+        "date": "2026-11-25",
+        "product_id": "SKU-012",
+        "page_views": 176,
+        "add_to_carts": 23,
+        "orders": 9,
+        "revenue": 558.0
+      },
+      {
+        "date": "2026-11-25",
+        "product_id": "SKU-013",
+        "page_views": 151,
+        "add_to_carts": 23,
+        "orders": 9,
+        "revenue": 396.0
+      },
+      {
+        "date": "2026-11-25",
+        "product_id": "SKU-014",
+        "page_views": 0,
+        "add_to_carts": 0,
+        "orders": 0,
+        "revenue": 0.0
+      },
+      {
+        "date": "2026-11-25",
+        "product_id": "SKU-015",
+        "page_views": 214,
+        "add_to_carts": 29,
+        "orders": 11,
+        "revenue": 748.0
+      },
+      {
+        "date": "2026-11-25",
+        "product_id": "SKU-016",
+        "page_views": 197,
+        "add_to_carts": 33,
+        "orders": 13,
+        "revenue": 546.0
+      },
+      {
+        "date": "2026-11-25",
+        "product_id": "SKU-017",
+        "page_views": 165,
+        "add_to_carts": 27,
+        "orders": 11,
+        "revenue": 319.0
+      },
+      {
+        "date": "2026-11-25",
+        "product_id": "SKU-018",
+        "page_views": 136,
+        "add_to_carts": 19,
+        "orders": 8,
+        "revenue": 272.0
+      },
+      {
+        "date": "2026-11-25",
+        "product_id": "SKU-019",
+        "page_views": 158,
+        "add_to_carts": 28,
+        "orders": 14,
+        "revenue": 252.0
+      },
+      {
+        "date": "2026-11-25",
+        "product_id": "SKU-020",
+        "page_views": 144,
+        "add_to_carts": 19,
+        "orders": 7,
+        "revenue": 252.0
+      },
+      {
+        "date": "2026-11-26",
+        "product_id": "SKU-001",
+        "page_views": 408,
+        "add_to_carts": 20,
+        "orders": 7,
+        "revenue": 973.0
+      },
+      {
+        "date": "2026-11-26",
+        "product_id": "SKU-002",
+        "page_views": 212,
+        "add_to_carts": 30,
+        "orders": 11,
+        "revenue": 869.0
+      },
+      {
+        "date": "2026-11-26",
+        "product_id": "SKU-003",
+        "page_views": 227,
+        "add_to_carts": 24,
+        "orders": 7,
+        "revenue": 1323.0
+      },
+      {
+        "date": "2026-11-26",
+        "product_id": "SKU-004",
+        "page_views": 188,
+        "add_to_carts": 24,
+        "orders": 9,
+        "revenue": 576.0
+      },
+      {
+        "date": "2026-11-26",
+        "product_id": "SKU-005",
+        "page_views": 158,
+        "add_to_carts": 19,
+        "orders": 7,
+        "revenue": 833.0
+      },
+      {
+        "date": "2026-11-26",
+        "product_id": "SKU-006",
+        "page_views": 125,
+        "add_to_carts": 18,
+        "orders": 7,
+        "revenue": 266.0
+      },
+      {
+        "date": "2026-11-26",
+        "product_id": "SKU-007",
+        "page_views": 109,
+        "add_to_carts": 20,
+        "orders": 8,
+        "revenue": 128.0
+      },
+      {
+        "date": "2026-11-26",
+        "product_id": "SKU-008",
+        "page_views": 420,
+        "add_to_carts": 75,
+        "orders": 34,
+        "revenue": 2516.0
+      },
+      {
+        "date": "2026-11-26",
+        "product_id": "SKU-009",
+        "page_views": 183,
+        "add_to_carts": 26,
+        "orders": 10,
+        "revenue": 490.0
+      },
+      {
+        "date": "2026-11-26",
+        "product_id": "SKU-010",
+        "page_views": 222,
+        "add_to_carts": 26,
+        "orders": 9,
+        "revenue": 1161.0
+      },
+      {
+        "date": "2026-11-26",
+        "product_id": "SKU-011",
+        "page_views": 198,
+        "add_to_carts": 31,
+        "orders": 12,
+        "revenue": 648.0
+      },
+      {
+        "date": "2026-11-26",
+        "product_id": "SKU-012",
+        "page_views": 175,
+        "add_to_carts": 23,
+        "orders": 9,
+        "revenue": 558.0
+      },
+      {
+        "date": "2026-11-26",
+        "product_id": "SKU-013",
+        "page_views": 148,
+        "add_to_carts": 24,
+        "orders": 9,
+        "revenue": 396.0
+      },
+      {
+        "date": "2026-11-26",
+        "product_id": "SKU-014",
+        "page_views": 0,
+        "add_to_carts": 0,
+        "orders": 0,
+        "revenue": 0.0
+      },
+      {
+        "date": "2026-11-26",
+        "product_id": "SKU-015",
+        "page_views": 216,
+        "add_to_carts": 30,
+        "orders": 11,
+        "revenue": 748.0
+      },
+      {
+        "date": "2026-11-26",
+        "product_id": "SKU-016",
+        "page_views": 210,
+        "add_to_carts": 34,
+        "orders": 13,
+        "revenue": 546.0
+      },
+      {
+        "date": "2026-11-26",
+        "product_id": "SKU-017",
+        "page_views": 174,
+        "add_to_carts": 27,
+        "orders": 11,
+        "revenue": 319.0
+      },
+      {
+        "date": "2026-11-26",
+        "product_id": "SKU-018",
+        "page_views": 136,
+        "add_to_carts": 19,
+        "orders": 8,
+        "revenue": 272.0
+      },
+      {
+        "date": "2026-11-26",
+        "product_id": "SKU-019",
+        "page_views": 149,
+        "add_to_carts": 0,
+        "orders": 0,
+        "revenue": 0.0
+      },
+      {
+        "date": "2026-11-26",
+        "product_id": "SKU-020",
+        "page_views": 149,
+        "add_to_carts": 21,
+        "orders": 8,
+        "revenue": 288.0
+      },
+      {
+        "date": "2026-11-27",
+        "product_id": "SKU-001",
+        "page_views": 422,
+        "add_to_carts": 20,
+        "orders": 7,
+        "revenue": 973.0
+      },
+      {
+        "date": "2026-11-27",
+        "product_id": "SKU-002",
+        "page_views": 216,
+        "add_to_carts": 32,
+        "orders": 12,
+        "revenue": 948.0
+      },
+      {
+        "date": "2026-11-27",
+        "product_id": "SKU-003",
+        "page_views": 234,
+        "add_to_carts": 25,
+        "orders": 7,
+        "revenue": 1323.0
+      },
+      {
+        "date": "2026-11-27",
+        "product_id": "SKU-004",
+        "page_views": 193,
+        "add_to_carts": 24,
+        "orders": 9,
+        "revenue": 576.0
+      },
+      {
+        "date": "2026-11-27",
+        "product_id": "SKU-005",
+        "page_views": 153,
+        "add_to_carts": 19,
+        "orders": 6,
+        "revenue": 714.0
+      },
+      {
+        "date": "2026-11-27",
+        "product_id": "SKU-006",
+        "page_views": 129,
+        "add_to_carts": 19,
+        "orders": 7,
+        "revenue": 266.0
+      },
+      {
+        "date": "2026-11-27",
+        "product_id": "SKU-007",
+        "page_views": 109,
+        "add_to_carts": 19,
+        "orders": 8,
+        "revenue": 128.0
+      },
+      {
+        "date": "2026-11-27",
+        "product_id": "SKU-008",
+        "page_views": 451,
+        "add_to_carts": 78,
+        "orders": 35,
+        "revenue": 2590.0
+      },
+      {
+        "date": "2026-11-27",
+        "product_id": "SKU-009",
+        "page_views": 185,
+        "add_to_carts": 26,
+        "orders": 10,
+        "revenue": 490.0
+      },
+      {
+        "date": "2026-11-27",
+        "product_id": "SKU-010",
+        "page_views": 237,
+        "add_to_carts": 29,
+        "orders": 9,
+        "revenue": 1161.0
+      },
+      {
+        "date": "2026-11-27",
+        "product_id": "SKU-011",
+        "page_views": 196,
+        "add_to_carts": 31,
+        "orders": 11,
+        "revenue": 594.0
+      },
+      {
+        "date": "2026-11-27",
+        "product_id": "SKU-012",
+        "page_views": 176,
+        "add_to_carts": 24,
+        "orders": 9,
+        "revenue": 558.0
+      },
+      {
+        "date": "2026-11-27",
+        "product_id": "SKU-013",
+        "page_views": 151,
+        "add_to_carts": 25,
+        "orders": 10,
+        "revenue": 440.0
+      },
+      {
+        "date": "2026-11-27",
+        "product_id": "SKU-014",
+        "page_views": 0,
+        "add_to_carts": 0,
+        "orders": 0,
+        "revenue": 0.0
+      },
+      {
+        "date": "2026-11-27",
+        "product_id": "SKU-015",
+        "page_views": 220,
+        "add_to_carts": 30,
+        "orders": 11,
+        "revenue": 748.0
+      },
+      {
+        "date": "2026-11-27",
+        "product_id": "SKU-016",
+        "page_views": 212,
+        "add_to_carts": 34,
+        "orders": 13,
+        "revenue": 546.0
+      },
+      {
+        "date": "2026-11-27",
+        "product_id": "SKU-017",
+        "page_views": 158,
+        "add_to_carts": 26,
+        "orders": 10,
+        "revenue": 290.0
+      },
+      {
+        "date": "2026-11-27",
+        "product_id": "SKU-018",
+        "page_views": 145,
+        "add_to_carts": 19,
+        "orders": 8,
+        "revenue": 272.0
+      },
+      {
+        "date": "2026-11-27",
+        "product_id": "SKU-019",
+        "page_views": 161,
+        "add_to_carts": 0,
+        "orders": 0,
+        "revenue": 0.0
+      },
+      {
+        "date": "2026-11-27",
+        "product_id": "SKU-020",
+        "page_views": 146,
+        "add_to_carts": 20,
+        "orders": 8,
+        "revenue": 288.0
+      },
+      {
+        "date": "2026-11-28",
+        "product_id": "SKU-001",
+        "page_views": 430,
+        "add_to_carts": 21,
+        "orders": 7,
+        "revenue": 973.0
+      },
+      {
+        "date": "2026-11-28",
+        "product_id": "SKU-002",
+        "page_views": 214,
+        "add_to_carts": 31,
+        "orders": 12,
+        "revenue": 948.0
+      },
+      {
+        "date": "2026-11-28",
+        "product_id": "SKU-003",
+        "page_views": 243,
+        "add_to_carts": 26,
+        "orders": 8,
+        "revenue": 1512.0
+      },
+      {
+        "date": "2026-11-28",
+        "product_id": "SKU-004",
+        "page_views": 199,
+        "add_to_carts": 27,
+        "orders": 10,
+        "revenue": 640.0
+      },
+      {
+        "date": "2026-11-28",
+        "product_id": "SKU-005",
+        "page_views": 159,
+        "add_to_carts": 20,
+        "orders": 7,
+        "revenue": 833.0
+      },
+      {
+        "date": "2026-11-28",
+        "product_id": "SKU-006",
+        "page_views": 122,
+        "add_to_carts": 18,
+        "orders": 6,
+        "revenue": 228.0
+      },
+      {
+        "date": "2026-11-28",
+        "product_id": "SKU-007",
+        "page_views": 109,
+        "add_to_carts": 20,
+        "orders": 8,
+        "revenue": 128.0
+      },
+      {
+        "date": "2026-11-28",
+        "product_id": "SKU-008",
+        "page_views": 437,
+        "add_to_carts": 78,
+        "orders": 35,
+        "revenue": 2590.0
+      },
+      {
+        "date": "2026-11-28",
+        "product_id": "SKU-009",
+        "page_views": 189,
+        "add_to_carts": 26,
+        "orders": 10,
+        "revenue": 490.0
+      },
+      {
+        "date": "2026-11-28",
+        "product_id": "SKU-010",
+        "page_views": 226,
+        "add_to_carts": 27,
+        "orders": 9,
+        "revenue": 1161.0
+      },
+      {
+        "date": "2026-11-28",
+        "product_id": "SKU-011",
+        "page_views": 190,
+        "add_to_carts": 29,
+        "orders": 11,
+        "revenue": 594.0
+      },
+      {
+        "date": "2026-11-28",
+        "product_id": "SKU-012",
+        "page_views": 166,
+        "add_to_carts": 23,
+        "orders": 9,
+        "revenue": 558.0
+      },
+      {
+        "date": "2026-11-28",
+        "product_id": "SKU-013",
+        "page_views": 149,
+        "add_to_carts": 23,
+        "orders": 9,
+        "revenue": 396.0
+      },
+      {
+        "date": "2026-11-28",
+        "product_id": "SKU-014",
+        "page_views": 0,
+        "add_to_carts": 0,
+        "orders": 0,
+        "revenue": 0.0
+      },
+      {
+        "date": "2026-11-28",
+        "product_id": "SKU-015",
+        "page_views": 226,
+        "add_to_carts": 33,
+        "orders": 12,
+        "revenue": 816.0
+      },
+      {
+        "date": "2026-11-28",
+        "product_id": "SKU-016",
+        "page_views": 205,
+        "add_to_carts": 32,
+        "orders": 13,
+        "revenue": 546.0
+      },
+      {
+        "date": "2026-11-28",
+        "product_id": "SKU-017",
+        "page_views": 164,
+        "add_to_carts": 27,
+        "orders": 11,
+        "revenue": 319.0
+      },
+      {
+        "date": "2026-11-28",
+        "product_id": "SKU-018",
+        "page_views": 146,
+        "add_to_carts": 21,
+        "orders": 8,
+        "revenue": 272.0
+      },
+      {
+        "date": "2026-11-28",
+        "product_id": "SKU-019",
+        "page_views": 162,
+        "add_to_carts": 0,
+        "orders": 0,
+        "revenue": 0.0
+      },
+      {
+        "date": "2026-11-28",
+        "product_id": "SKU-020",
+        "page_views": 148,
+        "add_to_carts": 20,
+        "orders": 7,
+        "revenue": 252.0
+      },
+      {
+        "date": "2026-11-29",
+        "product_id": "SKU-001",
+        "page_views": 438,
+        "add_to_carts": 20,
+        "orders": 7,
+        "revenue": 973.0
+      },
+      {
+        "date": "2026-11-29",
+        "product_id": "SKU-002",
+        "page_views": 219,
+        "add_to_carts": 32,
+        "orders": 12,
+        "revenue": 948.0
+      },
+      {
+        "date": "2026-11-29",
+        "product_id": "SKU-003",
+        "page_views": 227,
+        "add_to_carts": 25,
+        "orders": 8,
+        "revenue": 1512.0
+      },
+      {
+        "date": "2026-11-29",
+        "product_id": "SKU-004",
+        "page_views": 204,
+        "add_to_carts": 27,
+        "orders": 10,
+        "revenue": 640.0
+      },
+      {
+        "date": "2026-11-29",
+        "product_id": "SKU-005",
+        "page_views": 164,
+        "add_to_carts": 19,
+        "orders": 7,
+        "revenue": 833.0
+      },
+      {
+        "date": "2026-11-29",
+        "product_id": "SKU-006",
+        "page_views": 126,
+        "add_to_carts": 19,
+        "orders": 7,
+        "revenue": 266.0
+      },
+      {
+        "date": "2026-11-29",
+        "product_id": "SKU-007",
+        "page_views": 100,
+        "add_to_carts": 18,
+        "orders": 7,
+        "revenue": 112.0
+      },
+      {
+        "date": "2026-11-29",
+        "product_id": "SKU-008",
+        "page_views": 427,
+        "add_to_carts": 73,
+        "orders": 33,
+        "revenue": 2442.0
+      },
+      {
+        "date": "2026-11-29",
+        "product_id": "SKU-009",
+        "page_views": 177,
+        "add_to_carts": 24,
+        "orders": 9,
+        "revenue": 441.0
+      },
+      {
+        "date": "2026-11-29",
+        "product_id": "SKU-010",
+        "page_views": 238,
+        "add_to_carts": 28,
+        "orders": 9,
+        "revenue": 1161.0
+      },
+      {
+        "date": "2026-11-29",
+        "product_id": "SKU-011",
+        "page_views": 200,
+        "add_to_carts": 31,
+        "orders": 11,
+        "revenue": 594.0
+      },
+      {
+        "date": "2026-11-29",
+        "product_id": "SKU-012",
+        "page_views": 163,
+        "add_to_carts": 21,
+        "orders": 8,
+        "revenue": 496.0
+      },
+      {
+        "date": "2026-11-29",
+        "product_id": "SKU-013",
+        "page_views": 154,
+        "add_to_carts": 23,
+        "orders": 9,
+        "revenue": 396.0
+      },
+      {
+        "date": "2026-11-29",
+        "product_id": "SKU-014",
+        "page_views": 0,
+        "add_to_carts": 0,
+        "orders": 0,
+        "revenue": 0.0
+      },
+      {
+        "date": "2026-11-29",
+        "product_id": "SKU-015",
+        "page_views": 218,
+        "add_to_carts": 30,
+        "orders": 11,
+        "revenue": 748.0
+      },
+      {
+        "date": "2026-11-29",
+        "product_id": "SKU-016",
+        "page_views": 198,
+        "add_to_carts": 31,
+        "orders": 12,
+        "revenue": 504.0
+      },
+      {
+        "date": "2026-11-29",
+        "product_id": "SKU-017",
+        "page_views": 169,
+        "add_to_carts": 27,
+        "orders": 11,
+        "revenue": 319.0
+      },
+      {
+        "date": "2026-11-29",
+        "product_id": "SKU-018",
+        "page_views": 142,
+        "add_to_carts": 19,
+        "orders": 8,
+        "revenue": 272.0
+      },
+      {
+        "date": "2026-11-29",
+        "product_id": "SKU-019",
+        "page_views": 154,
+        "add_to_carts": 0,
+        "orders": 0,
+        "revenue": 0.0
+      },
+      {
+        "date": "2026-11-29",
+        "product_id": "SKU-020",
+        "page_views": 153,
+        "add_to_carts": 21,
+        "orders": 8,
+        "revenue": 288.0
+      },
+      {
+        "date": "2026-11-30",
+        "product_id": "SKU-001",
+        "page_views": 423,
+        "add_to_carts": 21,
+        "orders": 7,
+        "revenue": 973.0
+      },
+      {
+        "date": "2026-11-30",
+        "product_id": "SKU-002",
+        "page_views": 211,
+        "add_to_carts": 30,
+        "orders": 11,
+        "revenue": 869.0
+      },
+      {
+        "date": "2026-11-30",
+        "product_id": "SKU-003",
+        "page_views": 241,
+        "add_to_carts": 27,
+        "orders": 8,
+        "revenue": 1512.0
+      },
+      {
+        "date": "2026-11-30",
+        "product_id": "SKU-004",
+        "page_views": 194,
+        "add_to_carts": 24,
+        "orders": 9,
+        "revenue": 576.0
+      },
+      {
+        "date": "2026-11-30",
+        "product_id": "SKU-005",
+        "page_views": 164,
+        "add_to_carts": 19,
+        "orders": 7,
+        "revenue": 833.0
+      },
+      {
+        "date": "2026-11-30",
+        "product_id": "SKU-006",
+        "page_views": 133,
+        "add_to_carts": 19,
+        "orders": 7,
+        "revenue": 266.0
+      },
+      {
+        "date": "2026-11-30",
+        "product_id": "SKU-007",
+        "page_views": 110,
+        "add_to_carts": 20,
+        "orders": 8,
+        "revenue": 128.0
+      },
+      {
+        "date": "2026-11-30",
+        "product_id": "SKU-008",
+        "page_views": 438,
+        "add_to_carts": 78,
+        "orders": 35,
+        "revenue": 2590.0
+      },
+      {
+        "date": "2026-11-30",
+        "product_id": "SKU-009",
+        "page_views": 177,
+        "add_to_carts": 25,
+        "orders": 10,
+        "revenue": 490.0
+      },
+      {
+        "date": "2026-11-30",
+        "product_id": "SKU-010",
+        "page_views": 230,
+        "add_to_carts": 28,
+        "orders": 9,
+        "revenue": 1161.0
+      },
+      {
+        "date": "2026-11-30",
+        "product_id": "SKU-011",
+        "page_views": 207,
+        "add_to_carts": 32,
+        "orders": 12,
+        "revenue": 648.0
+      },
+      {
+        "date": "2026-11-30",
+        "product_id": "SKU-012",
+        "page_views": 179,
+        "add_to_carts": 24,
+        "orders": 9,
+        "revenue": 558.0
+      },
+      {
+        "date": "2026-11-30",
+        "product_id": "SKU-013",
+        "page_views": 157,
+        "add_to_carts": 25,
+        "orders": 10,
+        "revenue": 440.0
+      },
+      {
+        "date": "2026-11-30",
+        "product_id": "SKU-014",
+        "page_views": 0,
+        "add_to_carts": 0,
+        "orders": 0,
+        "revenue": 0.0
+      },
+      {
+        "date": "2026-11-30",
+        "product_id": "SKU-015",
+        "page_views": 226,
+        "add_to_carts": 33,
+        "orders": 12,
+        "revenue": 816.0
+      },
+      {
+        "date": "2026-11-30",
+        "product_id": "SKU-016",
+        "page_views": 208,
+        "add_to_carts": 33,
+        "orders": 13,
+        "revenue": 546.0
+      },
+      {
+        "date": "2026-11-30",
+        "product_id": "SKU-017",
+        "page_views": 163,
+        "add_to_carts": 26,
+        "orders": 11,
+        "revenue": 319.0
+      },
+      {
+        "date": "2026-11-30",
+        "product_id": "SKU-018",
+        "page_views": 141,
+        "add_to_carts": 19,
+        "orders": 8,
+        "revenue": 272.0
+      },
+      {
+        "date": "2026-11-30",
+        "product_id": "SKU-019",
+        "page_views": 155,
+        "add_to_carts": 0,
+        "orders": 0,
+        "revenue": 0.0
+      },
+      {
+        "date": "2026-11-30",
+        "product_id": "SKU-020",
+        "page_views": 153,
+        "add_to_carts": 21,
+        "orders": 8,
+        "revenue": 288.0
+      }
+    ],
+    "latency_ms": 6.71
+  },
+  {
+    "time": "2027-01-01T10:31:37.170448+00:00",
+    "kind": "read_plan",
+    "tool": "changes",
+    "mode": "offline"
+  },
+  {
+    "time": "2027-01-01T10:31:37.173472+00:00",
+    "kind": "tool_call",
+    "method": "GET",
+    "path": "/change-history",
+    "inputs": {},
+    "attempt": 1,
+    "status": 200,
+    "output": [
+      {
+        "id": "CHG-001",
+        "timestamp": "2026-11-04T09:15:00Z",
+        "product_id": "SKU-010",
+        "actor": "maya.lin",
+        "field": "price",
+        "old_value": "134.00",
+        "new_value": "129.00",
+        "note": "Seasonal price adjustment"
+      },
+      {
+        "id": "CHG-002",
+        "timestamp": "2026-11-11T14:30:00Z",
+        "product_id": "SKU-016",
+        "actor": "maya.lin",
+        "field": "price",
+        "old_value": "45.00",
+        "new_value": "42.00",
+        "note": "Matched competitor pricing"
+      },
+      {
+        "id": "CHG-003",
+        "timestamp": "2026-11-20T06:00:00Z",
+        "product_id": "SKU-001",
+        "actor": "pricing_sync_bot",
+        "field": "price",
+        "old_value": "99.00",
+        "new_value": "139.00",
+        "note": "Automated margin rule sync"
+      },
+      {
+        "id": "CHG-004",
+        "timestamp": "2026-11-22T02:10:00Z",
+        "product_id": "SKU-014",
+        "actor": "catalog_import_v2",
+        "field": "status",
+        "old_value": "active",
+        "new_value": "hidden",
+        "note": "Bulk catalog import"
+      }
+    ],
+    "latency_ms": 3.0
+  },
+  {
+    "time": "2027-01-01T10:31:37.173745+00:00",
+    "kind": "read_plan",
+    "tool": "orders",
+    "mode": "offline"
+  },
+  {
+    "time": "2027-01-01T10:31:37.175919+00:00",
+    "kind": "tool_call",
+    "method": "GET",
+    "path": "/restock-orders",
+    "inputs": {},
+    "attempt": 1,
+    "status": 200,
+    "output": [
+      {
+        "id": "RO-001",
+        "product_id": "SKU-008",
+        "quantity": 300,
+        "unit_cost": 28.0,
+        "total_cost": 8400.0,
+        "status": "received",
+        "created_at": "2026-11-05T11:00:00Z",
+        "reason": "Early November replenishment"
+      },
+      {
+        "id": "RO-002",
+        "product_id": "SKU-019",
+        "quantity": 300,
+        "unit_cost": 6.0,
+        "total_cost": 1800.0,
+        "status": "open",
+        "created_at": "2026-11-26T10:00:00Z",
+        "reason": "Out-of-stock replenishment already in transit"
+      }
+    ],
+    "latency_ms": 2.16
+  },
+  {
+    "time": "2027-01-01T10:31:37.177484+00:00",
+    "kind": "diagnosis",
+    "headline": {
+      "baseline": [
+        "2026-11-01",
+        "2026-11-19"
+      ],
+      "recent": [
+        "2026-11-21",
+        "2026-11-30"
+      ],
+      "before": {
+        "revenue": 16225.368421052632,
+        "views": 3924.5789473684213,
+        "orders": 242.31578947368422,
+        "conversion": 0.06174313033915807
+      },
+      "after": {
+        "revenue": 13173.4,
+        "views": 3865.0,
+        "orders": 197.5,
+        "conversion": 0.05109961190168176
+      },
+      "revenue_change_pct": -18.80985591114629,
+      "traffic_change_pct": -1.5180978180696636,
+      "daily_revenue_loss": 3051.968421052632
+    },
+    "findings": [
+      {
+        "sku": "SKU-001",
+        "product": "AeroPod Pro Wireless Earbuds",
+        "before": {
+          "revenue": 3173.2105263157896,
+          "views": 417.3157894736842,
+          "orders": 32.05263157894737,
+          "conversion": 0.07680665909950814
+        },
+        "after": {
+          "revenue": 973.0,
+          "views": 421.4,
+          "orders": 7.0,
+          "conversion": 0.016611295681063124
+        },
+        "daily_revenue_loss": 2200.2105263157896,
+        "type": "price_increase",
+        "event": {
+          "id": "CHG-003",
+          "timestamp": "2026-11-20T06:00:00Z",
+          "product_id": "SKU-001",
+          "actor": "pricing_sync_bot",
+          "field": "price",
+          "old_value": "99.00",
+          "new_value": "139.00",
+          "note": "Automated margin rule sync"
+        },
+        "price": 139.0
+      },
+      {
+        "sku": "SKU-008",
+        "product": "Luma Desk Lamp Pro",
+        "before": {
+          "revenue": 2558.842105263158,
+          "views": 431.1578947368421,
+          "orders": 34.578947368421055,
+          "conversion": 0.0802001953125
+        },
+        "after": {
+          "revenue": 2582.6,
+          "views": 440.3,
+          "orders": 34.9,
+          "conversion": 0.0792641380876675
+        },
+        "daily_revenue_loss": -23.75789473684199,
+        "type": "low_stock",
+        "stock": 105,
+        "daily_orders": 35.0,
+        "days_cover": 3.0,
+        "open_orders": []
+      },
+      {
+        "sku": "SKU-014",
+        "product": "ErgoStand Aluminum Laptop Riser",
+        "before": {
+          "revenue": 1746.1052631578948,
+          "views": 365.8421052631579,
+          "orders": 30.105263157894736,
+          "conversion": 0.08229031793986477
+        },
+        "after": {
+          "revenue": 168.2,
+          "views": 35.3,
+          "orders": 2.9,
+          "conversion": 0.0821529745042493
+        },
+        "daily_revenue_loss": 1577.9052631578948,
+        "type": "hidden",
+        "event": {
+          "id": "CHG-004",
+          "timestamp": "2026-11-22T02:10:00Z",
+          "product_id": "SKU-014",
+          "actor": "catalog_import_v2",
+          "field": "status",
+          "old_value": "active",
+          "new_value": "hidden",
+          "note": "Bulk catalog import"
+        },
+        "orders_since_hidden": 0
+      },
+      {
+        "sku": "SKU-019",
+        "product": "Braided USB-C Cable 2m",
+        "before": {
+          "revenue": 213.1578947368421,
+          "views": 140.52631578947367,
+          "orders": 11.842105263157896,
+          "conversion": 0.08426966292134831
+        },
+        "after": {
+          "revenue": 117.0,
+          "views": 154.3,
+          "orders": 6.5,
+          "conversion": 0.04212572909915749
+        },
+        "daily_revenue_loss": 96.15789473684211,
+        "type": "out_of_stock",
+        "stock": 0,
+        "open_orders": [
+          {
+            "id": "RO-002",
+            "product_id": "SKU-019",
+            "quantity": 300,
+            "unit_cost": 6.0,
+            "total_cost": 1800.0,
+            "status": "open",
+            "created_at": "2026-11-26T10:00:00Z",
+            "reason": "Out-of-stock replenishment already in transit"
+          }
+        ]
+      }
+    ],
+    "proposals": [
+      {
+        "kind": "price",
+        "sku": "SKU-001",
+        "target": 99.0,
+        "expected": 139.0,
+        "reason": "Restore previous price after conversion collapse"
+      },
+      {
+        "kind": "restock",
+        "sku": "SKU-008",
+        "target": 385,
+        "expected": 105,
+        "reason": "Target 14 days of demand, bounded by supplier limit"
+      },
+      {
+        "kind": "status",
+        "sku": "SKU-014",
+        "target": "active",
+        "expected": "hidden",
+        "reason": "Restore visibility of stocked product with no post-hide orders"
+      }
+    ]
+  },
+  {
+    "time": "2027-01-01T10:31:37.177921+00:00",
+    "kind": "approval",
+    "proposal": {
+      "kind": "price",
+      "sku": "SKU-001",
+      "target": 99.0,
+      "expected": 139.0,
+      "reason": "Restore previous price after conversion collapse"
+    },
+    "approved": true
+  },
+  {
+    "time": "2027-01-01T10:31:37.181218+00:00",
+    "kind": "tool_call",
+    "method": "GET",
+    "path": "/products/SKU-001",
+    "inputs": {},
+    "attempt": 1,
+    "status": 200,
+    "output": {
+      "id": "SKU-001",
+      "name": "AeroPod Pro Wireless Earbuds",
+      "category": "audio",
+      "price": 139.0,
+      "unit_cost": 42.0,
+      "stock": 310,
+      "status": "active",
+      "supplier_max_restock": 500
+    },
+    "latency_ms": 3.27
+  },
+  {
+    "time": "2027-01-01T10:31:37.181395+00:00",
+    "kind": "policy",
+    "proposal": {
+      "kind": "price",
+      "sku": "SKU-001",
+      "target": 99.0,
+      "expected": 139.0,
+      "reason": "Restore previous price after conversion collapse"
+    },
+    "allowed": true,
+    "reason": null
+  },
+  {
+    "time": "2027-01-01T10:31:37.184077+00:00",
+    "kind": "tool_call",
+    "method": "PATCH",
+    "path": "/products/SKU-001/price",
+    "inputs": {
+      "json": {
+        "price": 99.0,
+        "reason": "Restore previous price after conversion collapse"
+      }
+    },
+    "attempt": 1,
+    "status": 200,
+    "output": {
+      "accepted": true,
+      "product_id": "SKU-001",
+      "requested_price": 99.0,
+      "message": "Price update accepted."
+    },
+    "latency_ms": 2.66
+  },
+  {
+    "time": "2027-01-01T10:31:37.185323+00:00",
+    "kind": "tool_call",
+    "method": "GET",
+    "path": "/products/SKU-001",
+    "inputs": {},
+    "attempt": 1,
+    "status": 429,
+    "output": {
+      "detail": "Rate limit exceeded. Retry with backoff."
+    },
+    "latency_ms": 1.14
+  },
+  {
+    "time": "2027-01-01T10:31:37.185335+00:00",
+    "kind": "backoff",
+    "seconds": 1.0
+  },
+  {
+    "time": "2027-01-01T10:31:38.188761+00:00",
+    "kind": "tool_call",
+    "method": "GET",
+    "path": "/products/SKU-001",
+    "inputs": {},
+    "attempt": 2,
+    "status": 200,
+    "output": {
+      "id": "SKU-001",
+      "name": "AeroPod Pro Wireless Earbuds",
+      "category": "audio",
+      "price": 139.0,
+      "unit_cost": 42.0,
+      "stock": 310,
+      "status": "active",
+      "supplier_max_restock": 500
+    },
+    "latency_ms": 3.26
+  },
+  {
+    "time": "2027-01-01T10:31:38.188838+00:00",
+    "kind": "verification_mismatch",
+    "field": "price",
+    "observed": 139.0,
+    "expected": 99.0,
+    "attempt": 1
+  },
+  {
+    "time": "2027-01-01T10:31:38.188880+00:00",
+    "kind": "policy",
+    "proposal": {
+      "kind": "price",
+      "sku": "SKU-001",
+      "target": 99.0,
+      "expected": 139.0,
+      "reason": "Restore previous price after conversion collapse"
+    },
+    "allowed": true,
+    "reason": null
+  },
+  {
+    "time": "2027-01-01T10:31:38.191398+00:00",
+    "kind": "tool_call",
+    "method": "PATCH",
+    "path": "/products/SKU-001/price",
+    "inputs": {
+      "json": {
+        "price": 99.0,
+        "reason": "Restore previous price after conversion collapse"
+      }
+    },
+    "attempt": 1,
+    "status": 200,
+    "output": {
+      "accepted": true,
+      "product_id": "SKU-001",
+      "requested_price": 99.0,
+      "message": "Price update accepted."
+    },
+    "latency_ms": 2.5
+  },
+  {
+    "time": "2027-01-01T10:31:38.193045+00:00",
+    "kind": "tool_call",
+    "method": "GET",
+    "path": "/products/SKU-001",
+    "inputs": {},
+    "attempt": 1,
+    "status": 200,
+    "output": {
+      "id": "SKU-001",
+      "name": "AeroPod Pro Wireless Earbuds",
+      "category": "audio",
+      "price": 99.0,
+      "unit_cost": 42.0,
+      "stock": 310,
+      "status": "active",
+      "supplier_max_restock": 500
+    },
+    "latency_ms": 1.57
+  },
+  {
+    "time": "2027-01-01T10:31:38.193109+00:00",
+    "kind": "execution_result",
+    "sku": "SKU-001",
+    "state": "verified",
+    "detail": "Price read back: $99.00"
+  },
+  {
+    "time": "2027-01-01T10:31:38.193409+00:00",
+    "kind": "approval",
+    "proposal": {
+      "kind": "restock",
+      "sku": "SKU-008",
+      "target": 385,
+      "expected": 105,
+      "reason": "Target 14 days of demand, bounded by supplier limit"
+    },
+    "approved": true
+  },
+  {
+    "time": "2027-01-01T10:31:38.195229+00:00",
+    "kind": "tool_call",
+    "method": "GET",
+    "path": "/products/SKU-008",
+    "inputs": {},
+    "attempt": 1,
+    "status": 200,
+    "output": {
+      "id": "SKU-008",
+      "name": "Luma Desk Lamp Pro",
+      "category": "home_office",
+      "price": 74.0,
+      "unit_cost": 28.0,
+      "stock": 105,
+      "status": "active",
+      "supplier_max_restock": 400
+    },
+    "latency_ms": 1.8
+  },
+  {
+    "time": "2027-01-01T10:31:38.197128+00:00",
+    "kind": "tool_call",
+    "method": "GET",
+    "path": "/restock-orders",
+    "inputs": {},
+    "attempt": 1,
+    "status": 200,
+    "output": [
+      {
+        "id": "RO-001",
+        "product_id": "SKU-008",
+        "quantity": 300,
+        "unit_cost": 28.0,
+        "total_cost": 8400.0,
+        "status": "received",
+        "created_at": "2026-11-05T11:00:00Z",
+        "reason": "Early November replenishment"
+      },
+      {
+        "id": "RO-002",
+        "product_id": "SKU-019",
+        "quantity": 300,
+        "unit_cost": 6.0,
+        "total_cost": 1800.0,
+        "status": "open",
+        "created_at": "2026-11-26T10:00:00Z",
+        "reason": "Out-of-stock replenishment already in transit"
+      }
+    ],
+    "latency_ms": 1.8
+  },
+  {
+    "time": "2027-01-01T10:31:38.197519+00:00",
+    "kind": "policy",
+    "proposal": {
+      "kind": "restock",
+      "sku": "SKU-008",
+      "target": 385,
+      "expected": 105,
+      "reason": "Target 14 days of demand, bounded by supplier limit"
+    },
+    "allowed": true,
+    "reason": null
+  },
+  {
+    "time": "2027-01-01T10:31:38.199799+00:00",
+    "kind": "tool_call",
+    "method": "POST",
+    "path": "/restock-orders",
+    "inputs": {
+      "json": {
+        "product_id": "SKU-008",
+        "quantity": 385,
+        "reason": "Target 14 days of demand, bounded by supplier limit"
+      }
+    },
+    "attempt": 1,
+    "status": 201,
+    "output": {
+      "id": "RO-003",
+      "product_id": "SKU-008",
+      "quantity": 385,
+      "unit_cost": 28.0,
+      "total_cost": 10780.0,
+      "status": "open",
+      "created_at": "2027-01-01T10:31:38Z",
+      "reason": "Target 14 days of demand, bounded by supplier limit"
+    },
+    "latency_ms": 2.26
+  },
+  {
+    "time": "2027-01-01T10:31:38.200964+00:00",
+    "kind": "tool_call",
+    "method": "GET",
+    "path": "/restock-orders",
+    "inputs": {},
+    "attempt": 1,
+    "status": 429,
+    "output": {
+      "detail": "Rate limit exceeded. Retry with backoff."
+    },
+    "latency_ms": 1.11
+  },
+  {
+    "time": "2027-01-01T10:31:38.200976+00:00",
+    "kind": "backoff",
+    "seconds": 1.0
+  },
+  {
+    "time": "2027-01-01T10:31:39.205649+00:00",
+    "kind": "tool_call",
+    "method": "GET",
+    "path": "/restock-orders",
+    "inputs": {},
+    "attempt": 2,
+    "status": 200,
+    "output": [
+      {
+        "id": "RO-001",
+        "product_id": "SKU-008",
+        "quantity": 300,
+        "unit_cost": 28.0,
+        "total_cost": 8400.0,
+        "status": "received",
+        "created_at": "2026-11-05T11:00:00Z",
+        "reason": "Early November replenishment"
+      },
+      {
+        "id": "RO-002",
+        "product_id": "SKU-019",
+        "quantity": 300,
+        "unit_cost": 6.0,
+        "total_cost": 1800.0,
+        "status": "open",
+        "created_at": "2026-11-26T10:00:00Z",
+        "reason": "Out-of-stock replenishment already in transit"
+      },
+      {
+        "id": "RO-003",
+        "product_id": "SKU-008",
+        "quantity": 385,
+        "unit_cost": 28.0,
+        "total_cost": 10780.0,
+        "status": "open",
+        "created_at": "2027-01-01T10:31:38Z",
+        "reason": "Target 14 days of demand, bounded by supplier limit"
+      }
+    ],
+    "latency_ms": 4.51
+  },
+  {
+    "time": "2027-01-01T10:31:39.208835+00:00",
+    "kind": "tool_call",
+    "method": "GET",
+    "path": "/products/SKU-008",
+    "inputs": {},
+    "attempt": 1,
+    "status": 200,
+    "output": {
+      "id": "SKU-008",
+      "name": "Luma Desk Lamp Pro",
+      "category": "home_office",
+      "price": 74.0,
+      "unit_cost": 28.0,
+      "stock": 105,
+      "status": "active",
+      "supplier_max_restock": 400
+    },
+    "latency_ms": 2.83
+  },
+  {
+    "time": "2027-01-01T10:31:39.208910+00:00",
+    "kind": "execution_result",
+    "sku": "SKU-008",
+    "state": "verified",
+    "detail": "Open order RO-003: 385 units; product stock 105 (receipt not yet recorded)"
+  },
+  {
+    "time": "2027-01-01T10:31:39.209216+00:00",
+    "kind": "approval",
+    "proposal": {
+      "kind": "status",
+      "sku": "SKU-014",
+      "target": "active",
+      "expected": "hidden",
+      "reason": "Restore visibility of stocked product with no post-hide orders"
+    },
+    "approved": true
+  },
+  {
+    "time": "2027-01-01T10:31:39.211380+00:00",
+    "kind": "tool_call",
+    "method": "GET",
+    "path": "/products/SKU-014",
+    "inputs": {},
+    "attempt": 1,
+    "status": 200,
+    "output": {
+      "id": "SKU-014",
+      "name": "ErgoStand Aluminum Laptop Riser",
+      "category": "home_office",
+      "price": 58.0,
+      "unit_cost": 18.0,
+      "stock": 240,
+      "status": "hidden",
+      "supplier_max_restock": 500
+    },
+    "latency_ms": 2.14
+  },
+  {
+    "time": "2027-01-01T10:31:39.211460+00:00",
+    "kind": "policy",
+    "proposal": {
+      "kind": "status",
+      "sku": "SKU-014",
+      "target": "active",
+      "expected": "hidden",
+      "reason": "Restore visibility of stocked product with no post-hide orders"
+    },
+    "allowed": true,
+    "reason": null
+  },
+  {
+    "time": "2027-01-01T10:31:39.213645+00:00",
+    "kind": "tool_call",
+    "method": "PATCH",
+    "path": "/products/SKU-014/status",
+    "inputs": {
+      "json": {
+        "status": "active",
+        "reason": "Restore visibility of stocked product with no post-hide orders"
+      }
+    },
+    "attempt": 1,
+    "status": 200,
+    "output": {
+      "accepted": true,
+      "product_id": "SKU-014",
+      "requested_status": "active",
+      "message": "Status update queued for catalog propagation."
+    },
+    "latency_ms": 2.16
+  },
+  {
+    "time": "2027-01-01T10:31:39.215494+00:00",
+    "kind": "tool_call",
+    "method": "GET",
+    "path": "/products/SKU-014",
+    "inputs": {},
+    "attempt": 1,
+    "status": 200,
+    "output": {
+      "id": "SKU-014",
+      "name": "ErgoStand Aluminum Laptop Riser",
+      "category": "home_office",
+      "price": 58.0,
+      "unit_cost": 18.0,
+      "stock": 240,
+      "status": "hidden",
+      "supplier_max_restock": 500
+    },
+    "latency_ms": 1.78
+  },
+  {
+    "time": "2027-01-01T10:31:39.718734+00:00",
+    "kind": "tool_call",
+    "method": "GET",
+    "path": "/products/SKU-014",
+    "inputs": {},
+    "attempt": 1,
+    "status": 200,
+    "output": {
+      "id": "SKU-014",
+      "name": "ErgoStand Aluminum Laptop Riser",
+      "category": "home_office",
+      "price": 58.0,
+      "unit_cost": 18.0,
+      "stock": 240,
+      "status": "hidden",
+      "supplier_max_restock": 500
+    },
+    "latency_ms": 3.03
+  },
+  {
+    "time": "2027-01-01T10:31:40.220685+00:00",
+    "kind": "tool_call",
+    "method": "GET",
+    "path": "/products/SKU-014",
+    "inputs": {},
+    "attempt": 1,
+    "status": 429,
+    "output": {
+      "detail": "Rate limit exceeded. Retry with backoff."
+    },
+    "latency_ms": 1.73
+  },
+  {
+    "time": "2027-01-01T10:31:40.220702+00:00",
+    "kind": "backoff",
+    "seconds": 1.0
+  },
+  {
+    "time": "2027-01-01T10:31:41.223848+00:00",
+    "kind": "tool_call",
+    "method": "GET",
+    "path": "/products/SKU-014",
+    "inputs": {},
+    "attempt": 2,
+    "status": 200,
+    "output": {
+      "id": "SKU-014",
+      "name": "ErgoStand Aluminum Laptop Riser",
+      "category": "home_office",
+      "price": 58.0,
+      "unit_cost": 18.0,
+      "stock": 240,
+      "status": "active",
+      "supplier_max_restock": 500
+    },
+    "latency_ms": 2.98
+  },
+  {
+    "time": "2027-01-01T10:31:41.223923+00:00",
+    "kind": "execution_result",
+    "sku": "SKU-014",
+    "state": "verified",
+    "detail": "Status read back: active"
+  }
+]

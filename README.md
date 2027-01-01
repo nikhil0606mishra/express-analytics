@@ -1,6 +1,6 @@
 # Store Operations Agent — Express Analytics take-home
 
-A small Python CLI for the supplied Mock Store API. It investigates a revenue decline, computes evidence in Python, proposes limited actions, and only mutates the mock store after explicit interactive approval. This is a draft for candidate review, not a submitted assignment.
+A small Python CLI for the supplied Mock Store API. It investigates a revenue decline, computes evidence in Python, proposes limited actions, and only mutates the mock store after explicit interactive approval. Developed with AI coding assistance, as permitted by the assignment instructions.
 
 ## Run locally
 
@@ -24,7 +24,7 @@ Set `OPENAI_API_KEY` in your environment (never commit it); optionally set `OPEN
 ```bash
 uv run python -m store_agent.cli --llm --read-only
 ```
-The model chooses typed read tools; its outputs cannot invent actions or change data. The loop permits at most six model turns and only four recognized parameterless tools. The Python layer completes missing reads and calculates the diagnosis. Offline mode runs the same tools directly without credentials or cost. The model path was tested with a mocked HTTP response, not a paid live call; the model selects tools rather than interpreting raw data.
+The model chooses typed read tools; its outputs cannot invent actions or change data. The loop permits at most six model turns and only four recognized parameterless tools. The Python layer completes missing reads and calculates the diagnosis. The CLI explicitly reports which tools required fallback; a fallback is not a verified live model run. Offline mode runs the same tools directly without credentials or cost. The model path was tested with a mocked HTTP response, not a paid live call; the model selects tools rather than interpreting raw data.
 
 ## Actual example results
 
@@ -50,6 +50,6 @@ See [sample-run.txt](examples/sample-run.txt) for the actual CLI output generate
 
 ## Tests and limitations
 
-`pytest -q` discovers all 17 tests (6 provided, 11 new). Tests use reset/fault endpoints, mocked model responses and an injected clock. The local execution environment could not install pytest, but the exact same fixture-free functions were executed via `python examples/run_tests_without_pytest.py`: **17 passed, 0 failed**. See [test-results.txt](examples/test-results.txt). The CLI was independently exercised against a local HTTP mock.
+`pytest -q` discovers all 19 tests (6 provided, 13 new). Tests use reset/fault endpoints, mocked model responses and an injected clock. The local execution environment could not install pytest, but the exact same fixture-free functions were executed via `python examples/run_tests_without_pytest.py`: **19 passed, 0 failed**. See [test-results.txt](examples/test-results.txt). The CLI was independently exercised against a local HTTP mock.
 
 With more time: validate live model credentials and behavior; configurable report windows/thresholds; robust event-date matching when history extends beyond the sample; atomic version checks/idempotency keys to avoid concurrent manager edits and duplicate ambiguous restock submissions; add cost ceilings/lead times and a real budget approval workflow; redact and secure production logs. The mock API cannot atomically compare state and write, so a fresh read reduces but does not eliminate race conditions. Status may still propagate after a timeout, so unverified never means safe to retry. Revenue events and stock risk are not guaranteed causes or recoveries.

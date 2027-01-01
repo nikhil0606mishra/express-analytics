@@ -1,0 +1,21 @@
+Baseline 2026-11-01 to 2026-11-19; recent 2026-11-21 to 2026-11-30
+Revenue/day: $16,225.37 -> $13,173.40 (-18.81%)
+Views/day: 3,924.58 -> 3,865.00 (-1.52%)
+Findings (observational evidence, not guaranteed causality):
+  SKU-001: price $99.00 -> $139.00 on 2026-11-20; conversion 7.68% -> 1.66%; revenue/day lost $2,200.21
+  SKU-008: 105 units, 35.0 orders/day, 3.0 days cover, 0 open orders
+  SKU-014: hidden on 2026-11-22; 0 orders since hiding; revenue/day lost $1,577.91
+  SKU-019: stock=0; open restock: RO-002 (300 units)
+
+Proposal 1: SKU-001 price 139.0 -> 99.0: Restore previous price after conversion collapse
+Type 'approve 1' to apply, anything else to skip: approve 1
+  VERIFIED: Price read back: $99.00
+
+Proposal 2: SKU-008 restock 105 -> 385: Target 14 days of demand, bounded by supplier limit
+Type 'approve 2' to apply, anything else to skip: approve 2
+  VERIFIED: Open order RO-003: 385 units; product stock 105 (receipt not yet recorded)
+
+Proposal 3: SKU-014 status hidden -> active: Restore visibility of stocked product with no post-hide orders
+Type 'approve 3' to apply, anything else to skip: approve 3
+  VERIFIED: Status read back: active
+Trace: examples/sample-trace.json
